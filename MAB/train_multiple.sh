@@ -1,4 +1,5 @@
 #parameters
+set -e
 lrs="0.00005"
 epochs="1"
 warmup_ratios="0.05"
@@ -6,7 +7,7 @@ accumulation_steps="1"
 explore_rates="0.1"
 schedulers="linear cosine"
 
-random_gpu=$((RANDOM % 8))
+random_gpu=0
 echo "random_gpu: $random_gpu"
 # #parameters
 # lrs="0.00003"
@@ -38,7 +39,7 @@ python3 train_mab_mo_multiple.py \
     --reward_zero 4.49\
     --reward_one 2.3 \
     --reward_multiple 2.1 \
-    --generate_model_type 't5-xxl' 
+    --skip_dataset $skip_dataset --generate_model_type 't5-xl' 
 
 
 # # dataset:['musique', 'hotpotqa', '2wikimultihopqa','nq', 'trivia', 'squad']

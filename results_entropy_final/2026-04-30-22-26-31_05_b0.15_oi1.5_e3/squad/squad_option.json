@@ -1,0 +1,2502 @@
+{
+    "single_squad_dev_1002": {
+        "option": "B",
+        "prediction": "genome function and evolution",
+        "stepNum": 1
+    },
+    "single_squad_dev_1007": {
+        "option": "B",
+        "prediction": "unanswerable",
+        "stepNum": 1
+    },
+    "single_squad_dev_1012": {
+        "option": "B",
+        "prediction": "slave",
+        "stepNum": 1
+    },
+    "single_squad_dev_1035": {
+        "option": "B",
+        "prediction": "Taoiseach",
+        "stepNum": 1
+    },
+    "single_squad_dev_1038": {
+        "option": "B",
+        "prediction": "the Speaker of the Commons",
+        "stepNum": 1
+    },
+    "single_squad_dev_1071": {
+        "option": "B",
+        "prediction": "civil law",
+        "stepNum": 1
+    },
+    "single_squad_dev_1089": {
+        "option": "B",
+        "prediction": "Pope Pius XII",
+        "stepNum": 1
+    },
+    "single_squad_dev_1103": {
+        "option": "B",
+        "prediction": "conceptual development, space planning, site inspections, programming, research, communicating with the stakeholders of a project, construction management, and execution of the design",
+        "stepNum": 1
+    },
+    "single_squad_dev_1109": {
+        "option": "B",
+        "prediction": "Solid-state lighting",
+        "stepNum": 1
+    },
+    "single_squad_dev_111": {
+        "option": "B",
+        "prediction": "Kickstarter",
+        "stepNum": 1
+    },
+    "single_squad_dev_1132": {
+        "option": "B",
+        "prediction": "Poor-quality products",
+        "stepNum": 1
+    },
+    "single_squad_dev_1160": {
+        "option": "B",
+        "prediction": "Broadcasting House",
+        "stepNum": 1
+    },
+    "single_squad_dev_1188": {
+        "option": "B",
+        "prediction": "Union Street",
+        "stepNum": 1
+    },
+    "single_squad_dev_1202": {
+        "option": "B",
+        "prediction": "the lowest",
+        "stepNum": 1
+    },
+    "single_squad_dev_1208": {
+        "option": "B",
+        "prediction": "4",
+        "stepNum": 1
+    },
+    "single_squad_dev_1229": {
+        "option": "B",
+        "prediction": "1968",
+        "stepNum": 1
+    },
+    "single_squad_dev_1238": {
+        "option": "B",
+        "prediction": "a comet",
+        "stepNum": 1
+    },
+    "single_squad_dev_1247": {
+        "option": "B",
+        "prediction": "December 3, 1983",
+        "stepNum": 1
+    },
+    "single_squad_dev_1253": {
+        "option": "B",
+        "prediction": "Army Specialized Training Program",
+        "stepNum": 1
+    },
+    "single_squad_dev_1329": {
+        "option": "B",
+        "prediction": "mastodons",
+        "stepNum": 1
+    },
+    "single_squad_dev_135": {
+        "option": "B",
+        "prediction": "serve as a substitute for military service",
+        "stepNum": 1
+    },
+    "single_squad_dev_1378": {
+        "option": "B",
+        "prediction": "1931",
+        "stepNum": 1
+    },
+    "single_squad_dev_1381": {
+        "option": "B",
+        "prediction": "2000",
+        "stepNum": 1
+    },
+    "single_squad_dev_139": {
+        "option": "B",
+        "prediction": "James J. Hill",
+        "stepNum": 1
+    },
+    "single_squad_dev_1392": {
+        "option": "B",
+        "prediction": "rocks",
+        "stepNum": 1
+    },
+    "single_squad_dev_1436": {
+        "option": "B",
+        "prediction": "volumes",
+        "stepNum": 1
+    },
+    "single_squad_dev_144": {
+        "option": "B",
+        "prediction": "relation to the overall size of the entire group",
+        "stepNum": 1
+    },
+    "single_squad_dev_1442": {
+        "option": "B",
+        "prediction": "digital technology",
+        "stepNum": 1
+    },
+    "single_squad_dev_1458": {
+        "option": "B",
+        "prediction": "Governor of Osun State",
+        "stepNum": 1
+    },
+    "single_squad_dev_1481": {
+        "option": "C",
+        "prediction": "Faroese",
+        "stepNum": 6
+    },
+    "single_squad_dev_1500": {
+        "option": "B",
+        "prediction": "the reaction of acids on metals",
+        "stepNum": 1
+    },
+    "single_squad_dev_1518": {
+        "option": "B",
+        "prediction": "46,226",
+        "stepNum": 1
+    },
+    "single_squad_dev_1553": {
+        "option": "B",
+        "prediction": "5",
+        "stepNum": 1
+    },
+    "single_squad_dev_1557": {
+        "option": "B",
+        "prediction": "14 April 2007",
+        "stepNum": 1
+    },
+    "single_squad_dev_1567": {
+        "option": "B",
+        "prediction": "15th century",
+        "stepNum": 1
+    },
+    "single_squad_dev_1575": {
+        "option": "B",
+        "prediction": "National Credit Regulator",
+        "stepNum": 1
+    },
+    "single_squad_dev_1579": {
+        "option": "B",
+        "prediction": "television channel",
+        "stepNum": 1
+    },
+    "single_squad_dev_159": {
+        "option": "B",
+        "prediction": "1928",
+        "stepNum": 1
+    },
+    "single_squad_dev_1612": {
+        "option": "B",
+        "prediction": "adding the suffix's'",
+        "stepNum": 1
+    },
+    "single_squad_dev_1618": {
+        "option": "B",
+        "prediction": "Kristjan Jaak Peterson",
+        "stepNum": 1
+    },
+    "single_squad_dev_1631": {
+        "option": "B",
+        "prediction": "kaolin",
+        "stepNum": 1
+    },
+    "single_squad_dev_1635": {
+        "option": "B",
+        "prediction": "January 1, 2017",
+        "stepNum": 1
+    },
+    "single_squad_dev_1644": {
+        "option": "B",
+        "prediction": "$600 million",
+        "stepNum": 1
+    },
+    "single_squad_dev_1649": {
+        "option": "B",
+        "prediction": "11",
+        "stepNum": 1
+    },
+    "single_squad_dev_1655": {
+        "option": "B",
+        "prediction": "June 30, 2006",
+        "stepNum": 1
+    },
+    "single_squad_dev_167": {
+        "option": "B",
+        "prediction": "visceral pain and gut inflammation",
+        "stepNum": 1
+    },
+    "single_squad_dev_1677": {
+        "option": "C",
+        "prediction": "work",
+        "stepNum": 4
+    },
+    "single_squad_dev_1713": {
+        "option": "B",
+        "prediction": "1645",
+        "stepNum": 1
+    },
+    "single_squad_dev_173": {
+        "option": "B",
+        "prediction": "Dorothy Hodgkin",
+        "stepNum": 1
+    },
+    "single_squad_dev_1735": {
+        "option": "B",
+        "prediction": "1.2 million",
+        "stepNum": 1
+    },
+    "single_squad_dev_1746": {
+        "option": "B",
+        "prediction": "16 to 28 August 2014",
+        "stepNum": 1
+    },
+    "single_squad_dev_1759": {
+        "option": "B",
+        "prediction": "a UNESCO City of Music",
+        "stepNum": 1
+    },
+    "single_squad_dev_1780": {
+        "option": "B",
+        "prediction": "1987",
+        "stepNum": 1
+    },
+    "single_squad_dev_1818": {
+        "option": "B",
+        "prediction": "1929",
+        "stepNum": 1
+    },
+    "single_squad_dev_1866": {
+        "option": "B",
+        "prediction": "privatized less",
+        "stepNum": 1
+    },
+    "single_squad_dev_1880": {
+        "option": "B",
+        "prediction": "South Slavic",
+        "stepNum": 1
+    },
+    "single_squad_dev_1886": {
+        "option": "B",
+        "prediction": "the use of music notation",
+        "stepNum": 1
+    },
+    "single_squad_dev_1893": {
+        "option": "B",
+        "prediction": "women",
+        "stepNum": 1
+    },
+    "single_squad_dev_19": {
+        "option": "B",
+        "prediction": "undergraduate",
+        "stepNum": 1
+    },
+    "single_squad_dev_1919": {
+        "option": "B",
+        "prediction": "Eastern Alps",
+        "stepNum": 1
+    },
+    "single_squad_dev_194": {
+        "option": "B",
+        "prediction": "a march",
+        "stepNum": 1
+    },
+    "single_squad_dev_1950": {
+        "option": "B",
+        "prediction": "depth",
+        "stepNum": 1
+    },
+    "single_squad_dev_197": {
+        "option": "B",
+        "prediction": "Chopin's youngest sister Emilia",
+        "stepNum": 1
+    },
+    "single_squad_dev_1992": {
+        "option": "B",
+        "prediction": "A state's consent",
+        "stepNum": 1
+    },
+    "single_squad_dev_1996": {
+        "option": "B",
+        "prediction": "cannot be violated by any state",
+        "stepNum": 1
+    },
+    "single_squad_dev_2028": {
+        "option": "B",
+        "prediction": "Montenegro",
+        "stepNum": 1
+    },
+    "single_squad_dev_2038": {
+        "option": "B",
+        "prediction": "Islas de las Hermanas",
+        "stepNum": 1
+    },
+    "single_squad_dev_2043": {
+        "option": "B",
+        "prediction": "IJN 4th Fleet",
+        "stepNum": 1
+    },
+    "single_squad_dev_2051": {
+        "option": "B",
+        "prediction": "20",
+        "stepNum": 1
+    },
+    "single_squad_dev_2059": {
+        "option": "B",
+        "prediction": "ius militare",
+        "stepNum": 1
+    },
+    "single_squad_dev_2075": {
+        "option": "B",
+        "prediction": "pay indemnities",
+        "stepNum": 1
+    },
+    "single_squad_dev_2094": {
+        "option": "B",
+        "prediction": "19 BC",
+        "stepNum": 1
+    },
+    "single_squad_dev_2114": {
+        "option": "B",
+        "prediction": "American Revolutionary War",
+        "stepNum": 1
+    },
+    "single_squad_dev_2116": {
+        "option": "B",
+        "prediction": "1560",
+        "stepNum": 1
+    },
+    "single_squad_dev_2125": {
+        "option": "B",
+        "prediction": "in winter",
+        "stepNum": 1
+    },
+    "single_squad_dev_2139": {
+        "option": "C",
+        "prediction": "mRNA",
+        "stepNum": 1
+    },
+    "single_squad_dev_2153": {
+        "option": "B",
+        "prediction": "15-20% of all genes",
+        "stepNum": 1
+    },
+    "single_squad_dev_2175": {
+        "option": "B",
+        "prediction": "Oumarou Ganda Prize",
+        "stepNum": 1
+    },
+    "single_squad_dev_219": {
+        "option": "B",
+        "prediction": "tenth",
+        "stepNum": 1
+    },
+    "single_squad_dev_2194": {
+        "option": "B",
+        "prediction": "Amsterdam Avenue",
+        "stepNum": 1
+    },
+    "single_squad_dev_2222": {
+        "option": "B",
+        "prediction": "psychology",
+        "stepNum": 1
+    },
+    "single_squad_dev_2225": {
+        "option": "B",
+        "prediction": "the function of specific genes to be studied",
+        "stepNum": 1
+    },
+    "single_squad_dev_2253": {
+        "option": "B",
+        "prediction": "Ministry of Defence",
+        "stepNum": 1
+    },
+    "single_squad_dev_2272": {
+        "option": "B",
+        "prediction": "a new system of telecommunications",
+        "stepNum": 1
+    },
+    "single_squad_dev_229": {
+        "option": "B",
+        "prediction": "1895",
+        "stepNum": 1
+    },
+    "single_squad_dev_2301": {
+        "option": "B",
+        "prediction": "Variation",
+        "stepNum": 1
+    },
+    "single_squad_dev_2306": {
+        "option": "B",
+        "prediction": "Lumber",
+        "stepNum": 1
+    },
+    "single_squad_dev_2329": {
+        "option": "B",
+        "prediction": "Algeria",
+        "stepNum": 1
+    },
+    "single_squad_dev_233": {
+        "option": "B",
+        "prediction": "Michel Fokine",
+        "stepNum": 1
+    },
+    "single_squad_dev_2362": {
+        "option": "B",
+        "prediction": "Denmark",
+        "stepNum": 1
+    },
+    "single_squad_dev_24": {
+        "option": "C",
+        "prediction": "Central Collegiate Hockey Association",
+        "stepNum": 3
+    },
+    "single_squad_dev_2409": {
+        "option": "B",
+        "prediction": "processor cores",
+        "stepNum": 1
+    },
+    "single_squad_dev_2410": {
+        "option": "B",
+        "prediction": "computer",
+        "stepNum": 1
+    },
+    "single_squad_dev_2442": {
+        "option": "B",
+        "prediction": "escalating economic tension concerning trade and currency",
+        "stepNum": 1
+    },
+    "single_squad_dev_2498": {
+        "option": "B",
+        "prediction": "Aristotle",
+        "stepNum": 1
+    },
+    "single_squad_dev_2513": {
+        "option": "B",
+        "prediction": "The ability to navigate and orient themselves during migration",
+        "stepNum": 1
+    },
+    "single_squad_dev_2566": {
+        "option": "B",
+        "prediction": "2017",
+        "stepNum": 1
+    },
+    "single_squad_dev_2572": {
+        "option": "B",
+        "prediction": "1980s",
+        "stepNum": 1
+    },
+    "single_squad_dev_2575": {
+        "option": "B",
+        "prediction": "1980s",
+        "stepNum": 1
+    },
+    "single_squad_dev_2581": {
+        "option": "C",
+        "prediction": "New York City",
+        "stepNum": 3
+    },
+    "single_squad_dev_2583": {
+        "option": "B",
+        "prediction": "double platinum",
+        "stepNum": 1
+    },
+    "single_squad_dev_2598": {
+        "option": "B",
+        "prediction": "2010",
+        "stepNum": 1
+    },
+    "single_squad_dev_2609": {
+        "option": "B",
+        "prediction": "Spanish colonization of the Americas",
+        "stepNum": 1
+    },
+    "single_squad_dev_2613": {
+        "option": "B",
+        "prediction": "six",
+        "stepNum": 1
+    },
+    "single_squad_dev_2616": {
+        "option": "B",
+        "prediction": "two or more",
+        "stepNum": 1
+    },
+    "single_squad_dev_2617": {
+        "option": "C",
+        "prediction": "Perception of infrasound",
+        "stepNum": 2
+    },
+    "single_squad_dev_2619": {
+        "option": "C",
+        "prediction": "indefinite pitch",
+        "stepNum": 2
+    },
+    "single_squad_dev_2654": {
+        "option": "C",
+        "prediction": "Houston",
+        "stepNum": 2
+    },
+    "single_squad_dev_2658": {
+        "option": "B",
+        "prediction": "355",
+        "stepNum": 1
+    },
+    "single_squad_dev_2661": {
+        "option": "B",
+        "prediction": "0.6%",
+        "stepNum": 1
+    },
+    "single_squad_dev_2664": {
+        "option": "B",
+        "prediction": "Humans are living between the past and the uncertain future.",
+        "stepNum": 1
+    },
+    "single_squad_dev_2665": {
+        "option": "B",
+        "prediction": "social development",
+        "stepNum": 1
+    },
+    "single_squad_dev_2675": {
+        "option": "B",
+        "prediction": "at least $500,000.",
+        "stepNum": 1
+    },
+    "single_squad_dev_2685": {
+        "option": "B",
+        "prediction": "demographic",
+        "stepNum": 1
+    },
+    "single_squad_dev_2698": {
+        "option": "B",
+        "prediction": "high assurance from application of security engineering techniques to a rigorous development environment",
+        "stepNum": 1
+    },
+    "single_squad_dev_2702": {
+        "option": "B",
+        "prediction": "Avid Life Media",
+        "stepNum": 1
+    },
+    "single_squad_dev_2704": {
+        "option": "B",
+        "prediction": "Richard Clarke",
+        "stepNum": 1
+    },
+    "single_squad_dev_2708": {
+        "option": "B",
+        "prediction": "October",
+        "stepNum": 1
+    },
+    "single_squad_dev_2771": {
+        "option": "B",
+        "prediction": "world-leading",
+        "stepNum": 1
+    },
+    "single_squad_dev_2773": {
+        "option": "B",
+        "prediction": "Department of International Communication",
+        "stepNum": 1
+    },
+    "single_squad_dev_2799": {
+        "option": "B",
+        "prediction": "40",
+        "stepNum": 1
+    },
+    "single_squad_dev_2805": {
+        "option": "B",
+        "prediction": "Robert C. Solomon",
+        "stepNum": 1
+    },
+    "single_squad_dev_2820": {
+        "option": "B",
+        "prediction": "$4.07 billion",
+        "stepNum": 1
+    },
+    "single_squad_dev_2829": {
+        "option": "B",
+        "prediction": "derbi",
+        "stepNum": 1
+    },
+    "single_squad_dev_2839": {
+        "option": "B",
+        "prediction": "1878",
+        "stepNum": 1
+    },
+    "single_squad_dev_2849": {
+        "option": "B",
+        "prediction": "The Black Watch",
+        "stepNum": 1
+    },
+    "single_squad_dev_2854": {
+        "option": "B",
+        "prediction": "complicated inflectional word-endings",
+        "stepNum": 1
+    },
+    "single_squad_dev_2856": {
+        "option": "B",
+        "prediction": "commercial ship hull",
+        "stepNum": 1
+    },
+    "single_squad_dev_2857": {
+        "option": "B",
+        "prediction": "accelerate more quickly to gain lift",
+        "stepNum": 1
+    },
+    "single_squad_dev_2888": {
+        "option": "B",
+        "prediction": "lilac",
+        "stepNum": 1
+    },
+    "single_squad_dev_2912": {
+        "option": "B",
+        "prediction": "the pope",
+        "stepNum": 1
+    },
+    "single_squad_dev_2927": {
+        "option": "B",
+        "prediction": "discontinuing",
+        "stepNum": 1
+    },
+    "single_squad_dev_2987": {
+        "option": "B",
+        "prediction": "If a crop fails in a monoculture",
+        "stepNum": 1
+    },
+    "single_squad_dev_304": {
+        "option": "B",
+        "prediction": "Walmart",
+        "stepNum": 1
+    },
+    "single_squad_dev_3058": {
+        "option": "B",
+        "prediction": "17.1 years",
+        "stepNum": 1
+    },
+    "single_squad_dev_3061": {
+        "option": "B",
+        "prediction": "the U.S. and South Sudan",
+        "stepNum": 1
+    },
+    "single_squad_dev_3083": {
+        "option": "B",
+        "prediction": "60 degrees latitude",
+        "stepNum": 1
+    },
+    "single_squad_dev_3086": {
+        "option": "B",
+        "prediction": "21 July 1983",
+        "stepNum": 1
+    },
+    "single_squad_dev_3094": {
+        "option": "B",
+        "prediction": "Human Thermal Environments",
+        "stepNum": 1
+    },
+    "single_squad_dev_3122": {
+        "option": "B",
+        "prediction": "property market",
+        "stepNum": 1
+    },
+    "single_squad_dev_3126": {
+        "option": "B",
+        "prediction": "Adelaide",
+        "stepNum": 1
+    },
+    "single_squad_dev_3151": {
+        "option": "B",
+        "prediction": "Jim Bradbury",
+        "stepNum": 1
+    },
+    "single_squad_dev_3201": {
+        "option": "B",
+        "prediction": "1970",
+        "stepNum": 1
+    },
+    "single_squad_dev_3217": {
+        "option": "B",
+        "prediction": "Soviet self-propelled anti-aircraft gun",
+        "stepNum": 1
+    },
+    "single_squad_dev_3219": {
+        "option": "B",
+        "prediction": "three",
+        "stepNum": 1
+    },
+    "single_squad_dev_3225": {
+        "option": "B",
+        "prediction": "1000",
+        "stepNum": 1
+    },
+    "single_squad_dev_3233": {
+        "option": "B",
+        "prediction": "oblique forms, fewer strokes per character, and the joining of letters",
+        "stepNum": 1
+    },
+    "single_squad_dev_3274": {
+        "option": "C",
+        "prediction": "Jeff Immelt",
+        "stepNum": 4
+    },
+    "single_squad_dev_3301": {
+        "option": "B",
+        "prediction": "General George S. Patton",
+        "stepNum": 1
+    },
+    "single_squad_dev_3305": {
+        "option": "B",
+        "prediction": "1973",
+        "stepNum": 1
+    },
+    "single_squad_dev_3328": {
+        "option": "B",
+        "prediction": "653 km",
+        "stepNum": 1
+    },
+    "single_squad_dev_3336": {
+        "option": "C",
+        "prediction": "eastern Ethiopia and all of Eritrea",
+        "stepNum": 2
+    },
+    "single_squad_dev_3345": {
+        "option": "B",
+        "prediction": "Depleted uranium",
+        "stepNum": 1
+    },
+    "single_squad_dev_3353": {
+        "option": "B",
+        "prediction": ".5%",
+        "stepNum": 1
+    },
+    "single_squad_dev_3379": {
+        "option": "B",
+        "prediction": "Jean-Jacques Rousseau",
+        "stepNum": 1
+    },
+    "single_squad_dev_3409": {
+        "option": "B",
+        "prediction": "other time cues",
+        "stepNum": 1
+    },
+    "single_squad_dev_3432": {
+        "option": "B",
+        "prediction": "the abdication of his brother King Edward VIII",
+        "stepNum": 1
+    },
+    "single_squad_dev_3437": {
+        "option": "B",
+        "prediction": "Liberal leadership candidate",
+        "stepNum": 1
+    },
+    "single_squad_dev_3477": {
+        "option": "B",
+        "prediction": "1990s",
+        "stepNum": 1
+    },
+    "single_squad_dev_3479": {
+        "option": "B",
+        "prediction": "continued declines",
+        "stepNum": 1
+    },
+    "single_squad_dev_3486": {
+        "option": "B",
+        "prediction": "1100",
+        "stepNum": 1
+    },
+    "single_squad_dev_3488": {
+        "option": "B",
+        "prediction": "13.9%",
+        "stepNum": 1
+    },
+    "single_squad_dev_3492": {
+        "option": "B",
+        "prediction": "its external environmental impact",
+        "stepNum": 1
+    },
+    "single_squad_dev_3500": {
+        "option": "B",
+        "prediction": "38",
+        "stepNum": 1
+    },
+    "single_squad_dev_3503": {
+        "option": "B",
+        "prediction": "morphine",
+        "stepNum": 1
+    },
+    "single_squad_dev_3505": {
+        "option": "B",
+        "prediction": "William O. Douglas",
+        "stepNum": 1
+    },
+    "single_squad_dev_3514": {
+        "option": "B",
+        "prediction": "Minnesota",
+        "stepNum": 1
+    },
+    "single_squad_dev_3525": {
+        "option": "B",
+        "prediction": "$190",
+        "stepNum": 1
+    },
+    "single_squad_dev_3568": {
+        "option": "B",
+        "prediction": "fled",
+        "stepNum": 1
+    },
+    "single_squad_dev_3571": {
+        "option": "B",
+        "prediction": "Arian",
+        "stepNum": 1
+    },
+    "single_squad_dev_3608": {
+        "option": "B",
+        "prediction": "Cornish College of the Arts",
+        "stepNum": 1
+    },
+    "single_squad_dev_3609": {
+        "option": "B",
+        "prediction": "a cell, an input gate, an output gate and a forget gate",
+        "stepNum": 1
+    },
+    "single_squad_dev_3620": {
+        "option": "B",
+        "prediction": "African",
+        "stepNum": 1
+    },
+    "single_squad_dev_3622": {
+        "option": "B",
+        "prediction": "1827",
+        "stepNum": 1
+    },
+    "single_squad_dev_3635": {
+        "option": "B",
+        "prediction": "gumbo",
+        "stepNum": 1
+    },
+    "single_squad_dev_3669": {
+        "option": "B",
+        "prediction": "2013",
+        "stepNum": 1
+    },
+    "single_squad_dev_3672": {
+        "option": "B",
+        "prediction": "UK Misuse of Drugs Act",
+        "stepNum": 1
+    },
+    "single_squad_dev_3686": {
+        "option": "C",
+        "prediction": "Sa'dah",
+        "stepNum": 10
+    },
+    "single_squad_dev_3709": {
+        "option": "B",
+        "prediction": "10 November 1917",
+        "stepNum": 1
+    },
+    "single_squad_dev_371": {
+        "option": "B",
+        "prediction": "about two or three minutes",
+        "stepNum": 1
+    },
+    "single_squad_dev_3753": {
+        "option": "B",
+        "prediction": "1817",
+        "stepNum": 1
+    },
+    "single_squad_dev_3810": {
+        "option": "B",
+        "prediction": "the heartland",
+        "stepNum": 1
+    },
+    "single_squad_dev_3811": {
+        "option": "B",
+        "prediction": "2",
+        "stepNum": 1
+    },
+    "single_squad_dev_3828": {
+        "option": "B",
+        "prediction": "Diocletian",
+        "stepNum": 1
+    },
+    "single_squad_dev_3850": {
+        "option": "B",
+        "prediction": "204 BC",
+        "stepNum": 1
+    },
+    "single_squad_dev_3871": {
+        "option": "B",
+        "prediction": "Strict Observance",
+        "stepNum": 1
+    },
+    "single_squad_dev_3875": {
+        "option": "B",
+        "prediction": "Iberian Peninsula",
+        "stepNum": 1
+    },
+    "single_squad_dev_3893": {
+        "option": "B",
+        "prediction": "Franz Jellacic",
+        "stepNum": 1
+    },
+    "single_squad_dev_3894": {
+        "option": "B",
+        "prediction": "66",
+        "stepNum": 1
+    },
+    "single_squad_dev_3908": {
+        "option": "B",
+        "prediction": "the Malet coup",
+        "stepNum": 1
+    },
+    "single_squad_dev_391": {
+        "option": "B",
+        "prediction": "The Burmese government",
+        "stepNum": 1
+    },
+    "single_squad_dev_3918": {
+        "option": "B",
+        "prediction": "40,000",
+        "stepNum": 1
+    },
+    "single_squad_dev_3922": {
+        "option": "B",
+        "prediction": "Civil Code of Romania",
+        "stepNum": 1
+    },
+    "single_squad_dev_3943": {
+        "option": "B",
+        "prediction": "the first and second Unabomber attacks",
+        "stepNum": 1
+    },
+    "single_squad_dev_3948": {
+        "option": "B",
+        "prediction": "a certain number of non-specific electives that are required for certain majors",
+        "stepNum": 1
+    },
+    "single_squad_dev_3953": {
+        "option": "C",
+        "prediction": "University of Zurich",
+        "stepNum": 10
+    },
+    "single_squad_dev_396": {
+        "option": "B",
+        "prediction": "a children's home in the GDR",
+        "stepNum": 1
+    },
+    "single_squad_dev_3967": {
+        "option": "B",
+        "prediction": "Amoynese",
+        "stepNum": 1
+    },
+    "single_squad_dev_3971": {
+        "option": "B",
+        "prediction": "its meaning",
+        "stepNum": 1
+    },
+    "single_squad_dev_3985": {
+        "option": "B",
+        "prediction": "Ro de la Plata",
+        "stepNum": 1
+    },
+    "single_squad_dev_4000": {
+        "option": "B",
+        "prediction": "Our Lady of the Sacred Heart",
+        "stepNum": 1
+    },
+    "single_squad_dev_4025": {
+        "option": "B",
+        "prediction": "the 15 founding members of the club who met at the Royal Oak pub",
+        "stepNum": 1
+    },
+    "single_squad_dev_4072": {
+        "option": "B",
+        "prediction": "The campus of Wichita East High School",
+        "stepNum": 1
+    },
+    "single_squad_dev_4076": {
+        "option": "B",
+        "prediction": "1962",
+        "stepNum": 1
+    },
+    "single_squad_dev_4085": {
+        "option": "B",
+        "prediction": "Palace of Versailles",
+        "stepNum": 1
+    },
+    "single_squad_dev_4089": {
+        "option": "B",
+        "prediction": "the Government Butler",
+        "stepNum": 1
+    },
+    "single_squad_dev_4095": {
+        "option": "B",
+        "prediction": "Franjo Hanaman",
+        "stepNum": 1
+    },
+    "single_squad_dev_4208": {
+        "option": "B",
+        "prediction": "1907",
+        "stepNum": 1
+    },
+    "single_squad_dev_4212": {
+        "option": "B",
+        "prediction": "$2\u20133bn",
+        "stepNum": 1
+    },
+    "single_squad_dev_4231": {
+        "option": "B",
+        "prediction": "crypto-shredding",
+        "stepNum": 1
+    },
+    "single_squad_dev_4269": {
+        "option": "B",
+        "prediction": "12",
+        "stepNum": 1
+    },
+    "single_squad_dev_4282": {
+        "option": "B",
+        "prediction": "liger",
+        "stepNum": 1
+    },
+    "single_squad_dev_4292": {
+        "option": "B",
+        "prediction": "The Costume of Great Britain",
+        "stepNum": 1
+    },
+    "single_squad_dev_4332": {
+        "option": "B",
+        "prediction": "22%",
+        "stepNum": 1
+    },
+    "single_squad_dev_4386": {
+        "option": "B",
+        "prediction": "van Beethoven",
+        "stepNum": 1
+    },
+    "single_squad_dev_4409": {
+        "option": "B",
+        "prediction": "the arsenal of democracy",
+        "stepNum": 1
+    },
+    "single_squad_dev_4419": {
+        "option": "B",
+        "prediction": "Dutch Elm disease",
+        "stepNum": 1
+    },
+    "single_squad_dev_4425": {
+        "option": "B",
+        "prediction": "Downtown",
+        "stepNum": 1
+    },
+    "single_squad_dev_4453": {
+        "option": "B",
+        "prediction": "Interstate 95",
+        "stepNum": 1
+    },
+    "single_squad_dev_4465": {
+        "option": "B",
+        "prediction": "Mona Lisa Smile",
+        "stepNum": 1
+    },
+    "single_squad_dev_4479": {
+        "option": "B",
+        "prediction": "academic excellence",
+        "stepNum": 1
+    },
+    "single_squad_dev_448": {
+        "option": "B",
+        "prediction": "1913",
+        "stepNum": 1
+    },
+    "single_squad_dev_451": {
+        "option": "B",
+        "prediction": "2014",
+        "stepNum": 1
+    },
+    "single_squad_dev_4519": {
+        "option": "B",
+        "prediction": "Galeries Lafayette and Le Printemps",
+        "stepNum": 1
+    },
+    "single_squad_dev_4533": {
+        "option": "B",
+        "prediction": "common law",
+        "stepNum": 1
+    },
+    "single_squad_dev_4549": {
+        "option": "B",
+        "prediction": "Claude Roy Kirk Jr.",
+        "stepNum": 1
+    },
+    "single_squad_dev_4550": {
+        "option": "B",
+        "prediction": "liberal southeastern region and its traditionally conservative northern region",
+        "stepNum": 1
+    },
+    "single_squad_dev_4553": {
+        "option": "B",
+        "prediction": "So if the map generation algorithm changes, the map generated by a given seed will also change.",
+        "stepNum": 1
+    },
+    "single_squad_dev_4576": {
+        "option": "B",
+        "prediction": "2005",
+        "stepNum": 1
+    },
+    "single_squad_dev_4578": {
+        "option": "B",
+        "prediction": "2006",
+        "stepNum": 1
+    },
+    "single_squad_dev_4599": {
+        "option": "B",
+        "prediction": "Rakhine State",
+        "stepNum": 1
+    },
+    "single_squad_dev_462": {
+        "option": "B",
+        "prediction": "38.1%",
+        "stepNum": 1
+    },
+    "single_squad_dev_4624": {
+        "option": "B",
+        "prediction": "horizontal gene transfer",
+        "stepNum": 1
+    },
+    "single_squad_dev_4637": {
+        "option": "C",
+        "prediction": "Jeanie",
+        "stepNum": 10
+    },
+    "single_squad_dev_4645": {
+        "option": "B",
+        "prediction": "ABC",
+        "stepNum": 1
+    },
+    "single_squad_dev_4665": {
+        "option": "B",
+        "prediction": "1853",
+        "stepNum": 1
+    },
+    "single_squad_dev_4668": {
+        "option": "B",
+        "prediction": "30,000",
+        "stepNum": 1
+    },
+    "single_squad_dev_4680": {
+        "option": "B",
+        "prediction": "in the synthesis of chemicals and raw materials for construction and energy production, in environmental management, and the maintenance of biodiversity",
+        "stepNum": 1
+    },
+    "single_squad_dev_4697": {
+        "option": "B",
+        "prediction": "Queen of Pop",
+        "stepNum": 1
+    },
+    "single_squad_dev_4722": {
+        "option": "B",
+        "prediction": "Madonna",
+        "stepNum": 1
+    },
+    "single_squad_dev_4731": {
+        "option": "B",
+        "prediction": "Morton",
+        "stepNum": 1
+    },
+    "single_squad_dev_4736": {
+        "option": "B",
+        "prediction": "107",
+        "stepNum": 1
+    },
+    "single_squad_dev_4748": {
+        "option": "B",
+        "prediction": "south",
+        "stepNum": 1
+    },
+    "single_squad_dev_4791": {
+        "option": "B",
+        "prediction": "Imposing sanctions on an opponent also affects the economy of the imposing country to some degree. If import restrictions are promulgated, consumers in the imposing country may have restricted choices of goods. If export restrictions are imposed or if sanctions prohibit companies in the imposing country from trading with the target country, the imposing country may lose markets and investment opportunities to competing countries.",
+        "stepNum": 1
+    },
+    "single_squad_dev_4793": {
+        "option": "B",
+        "prediction": "Visiting Forces Agreement",
+        "stepNum": 1
+    },
+    "single_squad_dev_4797": {
+        "option": "B",
+        "prediction": "China",
+        "stepNum": 1
+    },
+    "single_squad_dev_4804": {
+        "option": "B",
+        "prediction": "Burma's annexation ushered in a new period of economic growth. The economic nature of society also changed dramatically.",
+        "stepNum": 1
+    },
+    "single_squad_dev_4821": {
+        "option": "B",
+        "prediction": "Ashkenazim",
+        "stepNum": 1
+    },
+    "single_squad_dev_4824": {
+        "option": "B",
+        "prediction": "early in the 20th century",
+        "stepNum": 1
+    },
+    "single_squad_dev_4827": {
+        "option": "B",
+        "prediction": "Christians",
+        "stepNum": 1
+    },
+    "single_squad_dev_4841": {
+        "option": "B",
+        "prediction": "reuse and recycle",
+        "stepNum": 1
+    },
+    "single_squad_dev_4872": {
+        "option": "B",
+        "prediction": "conspiring to commit misconduct in a public office",
+        "stepNum": 1
+    },
+    "single_squad_dev_491": {
+        "option": "B",
+        "prediction": "30,000",
+        "stepNum": 1
+    },
+    "single_squad_dev_4910": {
+        "option": "B",
+        "prediction": "HM Prison Shepton Mallet",
+        "stepNum": 1
+    },
+    "single_squad_dev_4950": {
+        "option": "B",
+        "prediction": "French Revolution",
+        "stepNum": 1
+    },
+    "single_squad_dev_4963": {
+        "option": "B",
+        "prediction": "London City Airport",
+        "stepNum": 1
+    },
+    "single_squad_dev_4993": {
+        "option": "B",
+        "prediction": "1920",
+        "stepNum": 1
+    },
+    "single_squad_dev_5052": {
+        "option": "B",
+        "prediction": "the centennial of the Glorious Revolution of 1688 and the landing of William III",
+        "stepNum": 1
+    },
+    "single_squad_dev_5053": {
+        "option": "B",
+        "prediction": "one of the greatest orators of his time",
+        "stepNum": 1
+    },
+    "single_squad_dev_5102": {
+        "option": "B",
+        "prediction": "Direct Connect",
+        "stepNum": 1
+    },
+    "single_squad_dev_5113": {
+        "option": "B",
+        "prediction": "Optimized for rapid acceleration",
+        "stepNum": 1
+    },
+    "single_squad_dev_5129": {
+        "option": "B",
+        "prediction": "federal initiative",
+        "stepNum": 1
+    },
+    "single_squad_dev_5138": {
+        "option": "B",
+        "prediction": "3.2%",
+        "stepNum": 1
+    },
+    "single_squad_dev_5140": {
+        "option": "B",
+        "prediction": "Product market liberalisation",
+        "stepNum": 1
+    },
+    "single_squad_dev_5195": {
+        "option": "C",
+        "prediction": "Carter\u2013Finley Stadium",
+        "stepNum": 4
+    },
+    "single_squad_dev_5216": {
+        "option": "B",
+        "prediction": "food",
+        "stepNum": 1
+    },
+    "single_squad_dev_5248": {
+        "option": "B",
+        "prediction": "1420",
+        "stepNum": 1
+    },
+    "single_squad_dev_5265": {
+        "option": "B",
+        "prediction": "peer-reviewed",
+        "stepNum": 1
+    },
+    "single_squad_dev_5266": {
+        "option": "B",
+        "prediction": "a person experiencing pronoia feels that the world around them conspires to do them good.",
+        "stepNum": 1
+    },
+    "single_squad_dev_5267": {
+        "option": "B",
+        "prediction": "the author's choice during his or her lifetime",
+        "stepNum": 1
+    },
+    "single_squad_dev_5277": {
+        "option": "C",
+        "prediction": "Medina",
+        "stepNum": 3
+    },
+    "single_squad_dev_5281": {
+        "option": "B",
+        "prediction": "the prophets",
+        "stepNum": 1
+    },
+    "single_squad_dev_5291": {
+        "option": "C",
+        "prediction": "Avicenna Square, Hamadan, Iran",
+        "stepNum": 10
+    },
+    "single_squad_dev_530": {
+        "option": "B",
+        "prediction": "the quest to destroy it",
+        "stepNum": 1
+    },
+    "single_squad_dev_5307": {
+        "option": "B",
+        "prediction": "tinkering with the design of the atom",
+        "stepNum": 1
+    },
+    "single_squad_dev_5339": {
+        "option": "B",
+        "prediction": "Nigeria",
+        "stepNum": 1
+    },
+    "single_squad_dev_5371": {
+        "option": "B",
+        "prediction": "Festival Oude Muziek",
+        "stepNum": 1
+    },
+    "single_squad_dev_5389": {
+        "option": "B",
+        "prediction": "a multi-purpose stadium in Arad, Romania",
+        "stepNum": 1
+    },
+    "single_squad_dev_539": {
+        "option": "B",
+        "prediction": "energy",
+        "stepNum": 1
+    },
+    "single_squad_dev_5399": {
+        "option": "B",
+        "prediction": "the Baltic Sea",
+        "stepNum": 1
+    },
+    "single_squad_dev_5426": {
+        "option": "B",
+        "prediction": "Galileo",
+        "stepNum": 1
+    },
+    "single_squad_dev_5441": {
+        "option": "B",
+        "prediction": "Statistics",
+        "stepNum": 1
+    },
+    "single_squad_dev_5451": {
+        "option": "B",
+        "prediction": "Western thought",
+        "stepNum": 1
+    },
+    "single_squad_dev_5462": {
+        "option": "B",
+        "prediction": ",, and in Middle English.",
+        "stepNum": 1
+    },
+    "single_squad_dev_5472": {
+        "option": "B",
+        "prediction": "infinitive",
+        "stepNum": 1
+    },
+    "single_squad_dev_549": {
+        "option": "B",
+        "prediction": "Sun21",
+        "stepNum": 1
+    },
+    "single_squad_dev_5547": {
+        "option": "B",
+        "prediction": "overly competitive environments in more prestigious schools",
+        "stepNum": 1
+    },
+    "single_squad_dev_555": {
+        "option": "B",
+        "prediction": "1,575\u201349,837 exajoules",
+        "stepNum": 1
+    },
+    "single_squad_dev_5560": {
+        "option": "B",
+        "prediction": "Forum non conveniens",
+        "stepNum": 1
+    },
+    "single_squad_dev_5569": {
+        "option": "B",
+        "prediction": "1789",
+        "stepNum": 1
+    },
+    "single_squad_dev_5612": {
+        "option": "B",
+        "prediction": "0",
+        "stepNum": 1
+    },
+    "single_squad_dev_5624": {
+        "option": "C",
+        "prediction": "recreational",
+        "stepNum": 10
+    },
+    "single_squad_dev_5627": {
+        "option": "B",
+        "prediction": "smoking",
+        "stepNum": 1
+    },
+    "single_squad_dev_5631": {
+        "option": "B",
+        "prediction": "Minamoto no Sanetomo",
+        "stepNum": 1
+    },
+    "single_squad_dev_5634": {
+        "option": "B",
+        "prediction": "every creature",
+        "stepNum": 1
+    },
+    "single_squad_dev_5654": {
+        "option": "B",
+        "prediction": "divine intervention",
+        "stepNum": 1
+    },
+    "single_squad_dev_5656": {
+        "option": "B",
+        "prediction": "so surrounded with prejudices",
+        "stepNum": 1
+    },
+    "single_squad_dev_5695": {
+        "option": "B",
+        "prediction": "1st century CE",
+        "stepNum": 1
+    },
+    "single_squad_dev_5752": {
+        "option": "B",
+        "prediction": "Timothy H. Lim",
+        "stepNum": 1
+    },
+    "single_squad_dev_5766": {
+        "option": "B",
+        "prediction": "Japan",
+        "stepNum": 1
+    },
+    "single_squad_dev_5768": {
+        "option": "B",
+        "prediction": "1949",
+        "stepNum": 1
+    },
+    "single_squad_dev_5788": {
+        "option": "B",
+        "prediction": "in a dry, cool place",
+        "stepNum": 1
+    },
+    "single_squad_dev_5790": {
+        "option": "B",
+        "prediction": "DVD",
+        "stepNum": 1
+    },
+    "single_squad_dev_5816": {
+        "option": "B",
+        "prediction": "United Russia",
+        "stepNum": 1
+    },
+    "single_squad_dev_5819": {
+        "option": "B",
+        "prediction": "2000",
+        "stepNum": 1
+    },
+    "single_squad_dev_5827": {
+        "option": "B",
+        "prediction": "Barbershop Harmony Society",
+        "stepNum": 1
+    },
+    "single_squad_dev_5837": {
+        "option": "B",
+        "prediction": "Michelangelo",
+        "stepNum": 1
+    },
+    "single_squad_dev_5838": {
+        "option": "B",
+        "prediction": "England",
+        "stepNum": 1
+    },
+    "single_squad_dev_5840": {
+        "option": "B",
+        "prediction": "The Dominican emphasis on learning and on charity distinguishes it from other monastic and mendicant orders",
+        "stepNum": 1
+    },
+    "single_squad_dev_5858": {
+        "option": "B",
+        "prediction": "hunting",
+        "stepNum": 1
+    },
+    "single_squad_dev_5933": {
+        "option": "B",
+        "prediction": "negative numbers",
+        "stepNum": 1
+    },
+    "single_squad_dev_5935": {
+        "option": "B",
+        "prediction": "a single character of text in a computer",
+        "stepNum": 1
+    },
+    "single_squad_dev_5948": {
+        "option": "B",
+        "prediction": "syllabic",
+        "stepNum": 1
+    },
+    "single_squad_dev_596": {
+        "option": "C",
+        "prediction": "communist sympathies",
+        "stepNum": 3
+    },
+    "single_squad_dev_5999": {
+        "option": "B",
+        "prediction": "$600 million",
+        "stepNum": 1
+    },
+    "single_squad_dev_6002": {
+        "option": "B",
+        "prediction": "Diffusion of innovations theory",
+        "stepNum": 1
+    },
+    "single_squad_dev_6032": {
+        "option": "B",
+        "prediction": "common law",
+        "stepNum": 1
+    },
+    "single_squad_dev_6044": {
+        "option": "B",
+        "prediction": "Administrative Rules Unit of the Secretary of State's Archives Division",
+        "stepNum": 1
+    },
+    "single_squad_dev_6050": {
+        "option": "B",
+        "prediction": "unanswerable",
+        "stepNum": 1
+    },
+    "single_squad_dev_6055": {
+        "option": "B",
+        "prediction": "Cactus League",
+        "stepNum": 1
+    },
+    "single_squad_dev_6080": {
+        "option": "B",
+        "prediction": "66.7%",
+        "stepNum": 1
+    },
+    "single_squad_dev_6090": {
+        "option": "B",
+        "prediction": "Thirty-nine",
+        "stepNum": 1
+    },
+    "single_squad_dev_6102": {
+        "option": "B",
+        "prediction": "Vedanta",
+        "stepNum": 1
+    },
+    "single_squad_dev_6140": {
+        "option": "B",
+        "prediction": "the Seneca Party",
+        "stepNum": 1
+    },
+    "single_squad_dev_6143": {
+        "option": "B",
+        "prediction": "Algerian",
+        "stepNum": 1
+    },
+    "single_squad_dev_6148": {
+        "option": "B",
+        "prediction": "Anwar Sadat",
+        "stepNum": 1
+    },
+    "single_squad_dev_6155": {
+        "option": "B",
+        "prediction": "he began to smoke more heavily and his health began to deteriorate",
+        "stepNum": 1
+    },
+    "single_squad_dev_6188": {
+        "option": "B",
+        "prediction": "Sand Timer",
+        "stepNum": 1
+    },
+    "single_squad_dev_6189": {
+        "option": "B",
+        "prediction": "Incense sticks and candles",
+        "stepNum": 1
+    },
+    "single_squad_dev_6193": {
+        "option": "B",
+        "prediction": "second law of thermodynamics",
+        "stepNum": 1
+    },
+    "single_squad_dev_6249": {
+        "option": "B",
+        "prediction": "90 out of 100",
+        "stepNum": 1
+    },
+    "single_squad_dev_6251": {
+        "option": "B",
+        "prediction": "a procedure similar to the Belgian handling of King Baudouin's objection",
+        "stepNum": 1
+    },
+    "single_squad_dev_6268": {
+        "option": "B",
+        "prediction": "1875",
+        "stepNum": 1
+    },
+    "single_squad_dev_6285": {
+        "option": "B",
+        "prediction": "\u00e9tale fundamental group",
+        "stepNum": 1
+    },
+    "single_squad_dev_629": {
+        "option": "B",
+        "prediction": "Ministry of Science, Technology and Higher Education",
+        "stepNum": 1
+    },
+    "single_squad_dev_630": {
+        "option": "B",
+        "prediction": "45%",
+        "stepNum": 1
+    },
+    "single_squad_dev_6317": {
+        "option": "B",
+        "prediction": "to discourage smoking by making it more inconvenient, and to stop harmful smoke being present in enclosed public spaces",
+        "stepNum": 1
+    },
+    "single_squad_dev_6323": {
+        "option": "C",
+        "prediction": "the only format to include the cut scene of Harrison Ford playing the part of the school principal telling off Elliott for letting the frogs free in the biology class",
+        "stepNum": 10
+    },
+    "single_squad_dev_6363": {
+        "option": "B",
+        "prediction": "Bah\u00e1' Faith",
+        "stepNum": 1
+    },
+    "single_squad_dev_6365": {
+        "option": "B",
+        "prediction": "infinitely old universe",
+        "stepNum": 1
+    },
+    "single_squad_dev_6383": {
+        "option": "B",
+        "prediction": "Jama'at-ud-Da'wah",
+        "stepNum": 1
+    },
+    "single_squad_dev_644": {
+        "option": "B",
+        "prediction": "Roc-A-Fella Records",
+        "stepNum": 1
+    },
+    "single_squad_dev_6476": {
+        "option": "B",
+        "prediction": "The Proffitts",
+        "stepNum": 1
+    },
+    "single_squad_dev_6478": {
+        "option": "B",
+        "prediction": "eggs",
+        "stepNum": 1
+    },
+    "single_squad_dev_648": {
+        "option": "B",
+        "prediction": "Steve Smith",
+        "stepNum": 1
+    },
+    "single_squad_dev_6501": {
+        "option": "B",
+        "prediction": "insects themselves",
+        "stepNum": 1
+    },
+    "single_squad_dev_6518": {
+        "option": "B",
+        "prediction": "Caucasians",
+        "stepNum": 1
+    },
+    "single_squad_dev_6546": {
+        "option": "B",
+        "prediction": "1960",
+        "stepNum": 1
+    },
+    "single_squad_dev_655": {
+        "option": "B",
+        "prediction": "two",
+        "stepNum": 1
+    },
+    "single_squad_dev_6566": {
+        "option": "B",
+        "prediction": "1909",
+        "stepNum": 1
+    },
+    "single_squad_dev_6569": {
+        "option": "B",
+        "prediction": "80 percent",
+        "stepNum": 1
+    },
+    "single_squad_dev_658": {
+        "option": "C",
+        "prediction": "John Legend",
+        "stepNum": 4
+    },
+    "single_squad_dev_6580": {
+        "option": "B",
+        "prediction": "78,338",
+        "stepNum": 1
+    },
+    "single_squad_dev_6597": {
+        "option": "B",
+        "prediction": "new branches of mathematics were developed",
+        "stepNum": 1
+    },
+    "single_squad_dev_6598": {
+        "option": "B",
+        "prediction": "Asclepius",
+        "stepNum": 1
+    },
+    "single_squad_dev_6603": {
+        "option": "B",
+        "prediction": "tears",
+        "stepNum": 1
+    },
+    "single_squad_dev_6616": {
+        "option": "B",
+        "prediction": "his safety",
+        "stepNum": 1
+    },
+    "single_squad_dev_663": {
+        "option": "B",
+        "prediction": "as a remark that he made in a public forum.",
+        "stepNum": 1
+    },
+    "single_squad_dev_6637": {
+        "option": "B",
+        "prediction": "26 January 1966",
+        "stepNum": 1
+    },
+    "single_squad_dev_6644": {
+        "option": "B",
+        "prediction": "Polish September Campaign",
+        "stepNum": 1
+    },
+    "single_squad_dev_6645": {
+        "option": "B",
+        "prediction": "national unification",
+        "stepNum": 1
+    },
+    "single_squad_dev_6649": {
+        "option": "B",
+        "prediction": "Nobunaga the Fool",
+        "stepNum": 1
+    },
+    "single_squad_dev_6669": {
+        "option": "B",
+        "prediction": "justify completely doing without any analysis or design at all",
+        "stepNum": 1
+    },
+    "single_squad_dev_6670": {
+        "option": "B",
+        "prediction": "a predetermined depth",
+        "stepNum": 1
+    },
+    "single_squad_dev_67": {
+        "option": "B",
+        "prediction": "Jay-Z",
+        "stepNum": 1
+    },
+    "single_squad_dev_6703": {
+        "option": "B",
+        "prediction": "Palermo's economic growth over the years has brought the opening of many new businesses.",
+        "stepNum": 1
+    },
+    "single_squad_dev_673": {
+        "option": "B",
+        "prediction": "Christian",
+        "stepNum": 1
+    },
+    "single_squad_dev_6757": {
+        "option": "B",
+        "prediction": "data",
+        "stepNum": 1
+    },
+    "single_squad_dev_6762": {
+        "option": "B",
+        "prediction": "radiant energy from the Sun",
+        "stepNum": 1
+    },
+    "single_squad_dev_6766": {
+        "option": "B",
+        "prediction": "electricity",
+        "stepNum": 1
+    },
+    "single_squad_dev_6804": {
+        "option": "B",
+        "prediction": "commercial centres and routes",
+        "stepNum": 1
+    },
+    "single_squad_dev_6824": {
+        "option": "B",
+        "prediction": "not accelerating",
+        "stepNum": 1
+    },
+    "single_squad_dev_6910": {
+        "option": "B",
+        "prediction": "1978",
+        "stepNum": 1
+    },
+    "single_squad_dev_6934": {
+        "option": "B",
+        "prediction": "6.6 miles",
+        "stepNum": 1
+    },
+    "single_squad_dev_6937": {
+        "option": "B",
+        "prediction": "size and time of year",
+        "stepNum": 1
+    },
+    "single_squad_dev_6961": {
+        "option": "B",
+        "prediction": "Friedrich Nietzsche",
+        "stepNum": 1
+    },
+    "single_squad_dev_6971": {
+        "option": "B",
+        "prediction": "17th and 18th centuries",
+        "stepNum": 1
+    },
+    "single_squad_dev_6989": {
+        "option": "B",
+        "prediction": "1781",
+        "stepNum": 1
+    },
+    "single_squad_dev_699": {
+        "option": "B",
+        "prediction": "unsatisfactoriness",
+        "stepNum": 1
+    },
+    "single_squad_dev_7002": {
+        "option": "B",
+        "prediction": "Nashville",
+        "stepNum": 1
+    },
+    "single_squad_dev_7023": {
+        "option": "B",
+        "prediction": "Noise music",
+        "stepNum": 1
+    },
+    "single_squad_dev_7024": {
+        "option": "B",
+        "prediction": "postminimal music",
+        "stepNum": 1
+    },
+    "single_squad_dev_7027": {
+        "option": "B",
+        "prediction": "Burnside Rules",
+        "stepNum": 1
+    },
+    "single_squad_dev_704": {
+        "option": "B",
+        "prediction": "magnetic flux",
+        "stepNum": 1
+    },
+    "single_squad_dev_7053": {
+        "option": "B",
+        "prediction": "the new connection with Prussia meant an improvement in business",
+        "stepNum": 1
+    },
+    "single_squad_dev_7054": {
+        "option": "B",
+        "prediction": "Ferenc Kszeghy",
+        "stepNum": 1
+    },
+    "single_squad_dev_7069": {
+        "option": "B",
+        "prediction": "Kim Philby",
+        "stepNum": 1
+    },
+    "single_squad_dev_7071": {
+        "option": "B",
+        "prediction": "English and French were made the official languages in Quebec Courts and the |provincial legislature",
+        "stepNum": 1
+    },
+    "single_squad_dev_7105": {
+        "option": "B",
+        "prediction": "Shakib Arslan",
+        "stepNum": 1
+    },
+    "single_squad_dev_7118": {
+        "option": "B",
+        "prediction": "Mauritania",
+        "stepNum": 1
+    },
+    "single_squad_dev_7145": {
+        "option": "B",
+        "prediction": "3",
+        "stepNum": 1
+    },
+    "single_squad_dev_7179": {
+        "option": "B",
+        "prediction": "1981",
+        "stepNum": 1
+    },
+    "single_squad_dev_7188": {
+        "option": "B",
+        "prediction": "September 1987",
+        "stepNum": 1
+    },
+    "single_squad_dev_7217": {
+        "option": "B",
+        "prediction": "60th floor",
+        "stepNum": 1
+    },
+    "single_squad_dev_7223": {
+        "option": "B",
+        "prediction": "Uranus",
+        "stepNum": 1
+    },
+    "single_squad_dev_7250": {
+        "option": "B",
+        "prediction": "",
+        "stepNum": 1
+    },
+    "single_squad_dev_7254": {
+        "option": "B",
+        "prediction": "12 kV",
+        "stepNum": 1
+    },
+    "single_squad_dev_726": {
+        "option": "B",
+        "prediction": "the Filioque",
+        "stepNum": 1
+    },
+    "single_squad_dev_7312": {
+        "option": "B",
+        "prediction": "Crosses in heraldry",
+        "stepNum": 1
+    },
+    "single_squad_dev_7327": {
+        "option": "B",
+        "prediction": "English Channel",
+        "stepNum": 1
+    },
+    "single_squad_dev_7328": {
+        "option": "B",
+        "prediction": "Battle of Britain Day",
+        "stepNum": 1
+    },
+    "single_squad_dev_7338": {
+        "option": "B",
+        "prediction": "one million",
+        "stepNum": 1
+    },
+    "single_squad_dev_7349": {
+        "option": "B",
+        "prediction": "a vertical dive into the wind using the Aldis Sight to align the aircraft",
+        "stepNum": 1
+    },
+    "single_squad_dev_7374": {
+        "option": "B",
+        "prediction": "1850",
+        "stepNum": 1
+    },
+    "single_squad_dev_7382": {
+        "option": "C",
+        "prediction": "flow rate",
+        "stepNum": 1
+    },
+    "single_squad_dev_7404": {
+        "option": "B",
+        "prediction": "a country's needs",
+        "stepNum": 1
+    },
+    "single_squad_dev_7415": {
+        "option": "B",
+        "prediction": "aides-de-camp",
+        "stepNum": 1
+    },
+    "single_squad_dev_7419": {
+        "option": "B",
+        "prediction": "23",
+        "stepNum": 1
+    },
+    "single_squad_dev_7436": {
+        "option": "B",
+        "prediction": "1832",
+        "stepNum": 1
+    },
+    "single_squad_dev_7450": {
+        "option": "B",
+        "prediction": "1013",
+        "stepNum": 1
+    },
+    "single_squad_dev_7453": {
+        "option": "B",
+        "prediction": "Belief",
+        "stepNum": 1
+    },
+    "single_squad_dev_7468": {
+        "option": "B",
+        "prediction": "Italy",
+        "stepNum": 1
+    },
+    "single_squad_dev_7485": {
+        "option": "B",
+        "prediction": "over 100 million",
+        "stepNum": 1
+    },
+    "single_squad_dev_7490": {
+        "option": "B",
+        "prediction": "bacteria",
+        "stepNum": 1
+    },
+    "single_squad_dev_7530": {
+        "option": "B",
+        "prediction": "Ryder Cup",
+        "stepNum": 1
+    },
+    "single_squad_dev_7537": {
+        "option": "B",
+        "prediction": "Uralian orogeny",
+        "stepNum": 1
+    },
+    "single_squad_dev_7551": {
+        "option": "B",
+        "prediction": "Germany",
+        "stepNum": 1
+    },
+    "single_squad_dev_7581": {
+        "option": "B",
+        "prediction": "modified reactance",
+        "stepNum": 1
+    },
+    "single_squad_dev_7582": {
+        "option": "B",
+        "prediction": "at the anti-resonant frequency",
+        "stepNum": 1
+    },
+    "single_squad_dev_7669": {
+        "option": "B",
+        "prediction": "preventing the spread of HIV",
+        "stepNum": 1
+    },
+    "single_squad_dev_7689": {
+        "option": "B",
+        "prediction": "data",
+        "stepNum": 1
+    },
+    "single_squad_dev_7725": {
+        "option": "B",
+        "prediction": "",
+        "stepNum": 1
+    },
+    "single_squad_dev_7726": {
+        "option": "B",
+        "prediction": "December 1971",
+        "stepNum": 1
+    },
+    "single_squad_dev_7738": {
+        "option": "B",
+        "prediction": "8th century BC",
+        "stepNum": 1
+    },
+    "single_squad_dev_7764": {
+        "option": "B",
+        "prediction": "Armenians program",
+        "stepNum": 1
+    },
+    "single_squad_dev_7777": {
+        "option": "C",
+        "prediction": "the conversion of food/fuel to energy to run cellular processes; the conversion of food/fuel to building blocks for proteins, lipids, nucleic acids, and some carbohydrates; and the elimination of nitrogenous wastes",
+        "stepNum": 2
+    },
+    "single_squad_dev_7779": {
+        "option": "C",
+        "prediction": "organic molecules",
+        "stepNum": 4
+    },
+    "single_squad_dev_7804": {
+        "option": "B",
+        "prediction": "type designation",
+        "stepNum": 1
+    },
+    "single_squad_dev_7819": {
+        "option": "B",
+        "prediction": "two",
+        "stepNum": 1
+    },
+    "single_squad_dev_7837": {
+        "option": "B",
+        "prediction": "Optus",
+        "stepNum": 1
+    },
+    "single_squad_dev_7841": {
+        "option": "B",
+        "prediction": "Currently, Super League and Championship clubs are allowed a maximum of 5 foreign players, while League 1 clubs are allowed just 2.",
+        "stepNum": 1
+    },
+    "single_squad_dev_7846": {
+        "option": "B",
+        "prediction": "malachite",
+        "stepNum": 1
+    },
+    "single_squad_dev_7853": {
+        "option": "B",
+        "prediction": "Hasdrubal the Fair",
+        "stepNum": 1
+    },
+    "single_squad_dev_7863": {
+        "option": "B",
+        "prediction": "Augustus",
+        "stepNum": 1
+    },
+    "single_squad_dev_7902": {
+        "option": "B",
+        "prediction": "third-largest provider of ground forces to South Vietnam",
+        "stepNum": 1
+    },
+    "single_squad_dev_796": {
+        "option": "B",
+        "prediction": "Chris Harrison",
+        "stepNum": 1
+    },
+    "single_squad_dev_7966": {
+        "option": "B",
+        "prediction": "93",
+        "stepNum": 1
+    },
+    "single_squad_dev_8026": {
+        "option": "B",
+        "prediction": "1722",
+        "stepNum": 1
+    },
+    "single_squad_dev_8032": {
+        "option": "B",
+        "prediction": "Constitution of the Islamic Republic of Iran",
+        "stepNum": 1
+    },
+    "single_squad_dev_8033": {
+        "option": "B",
+        "prediction": "$84 billion",
+        "stepNum": 1
+    },
+    "single_squad_dev_8084": {
+        "option": "B",
+        "prediction": "Accra",
+        "stepNum": 1
+    },
+    "single_squad_dev_8098": {
+        "option": "B",
+        "prediction": "2010",
+        "stepNum": 1
+    },
+    "single_squad_dev_8116": {
+        "option": "B",
+        "prediction": "1973",
+        "stepNum": 1
+    },
+    "single_squad_dev_8123": {
+        "option": "B",
+        "prediction": "Sibusiso Dlamini",
+        "stepNum": 1
+    },
+    "single_squad_dev_8196": {
+        "option": "B",
+        "prediction": "silt deposited by the Tigris and the Euphrates",
+        "stepNum": 1
+    },
+    "single_squad_dev_8222": {
+        "option": "B",
+        "prediction": "Tuvaluan",
+        "stepNum": 1
+    },
+    "single_squad_dev_829": {
+        "option": "B",
+        "prediction": "$900 million",
+        "stepNum": 1
+    },
+    "single_squad_dev_8294": {
+        "option": "B",
+        "prediction": "September 18, 1947",
+        "stepNum": 1
+    },
+    "single_squad_dev_8309": {
+        "option": "B",
+        "prediction": "primarily conducts aerial warfare",
+        "stepNum": 1
+    },
+    "single_squad_dev_8322": {
+        "option": "B",
+        "prediction": "lead",
+        "stepNum": 1
+    },
+    "single_squad_dev_8333": {
+        "option": "B",
+        "prediction": "the atmosphere",
+        "stepNum": 1
+    },
+    "single_squad_dev_8335": {
+        "option": "B",
+        "prediction": "Capillaries",
+        "stepNum": 1
+    },
+    "single_squad_dev_8357": {
+        "option": "B",
+        "prediction": "Han Chinese living in Ming dynasty",
+        "stepNum": 1
+    },
+    "single_squad_dev_840": {
+        "option": "B",
+        "prediction": "",
+        "stepNum": 1
+    },
+    "single_squad_dev_8404": {
+        "option": "B",
+        "prediction": "The Olmec",
+        "stepNum": 1
+    },
+    "single_squad_dev_8422": {
+        "option": "B",
+        "prediction": "southern Syria to Cyrene and south to",
+        "stepNum": 1
+    },
+    "single_squad_dev_8426": {
+        "option": "B",
+        "prediction": "1958",
+        "stepNum": 1
+    },
+    "single_squad_dev_8427": {
+        "option": "B",
+        "prediction": "foreign investment",
+        "stepNum": 1
+    },
+    "single_squad_dev_8432": {
+        "option": "B",
+        "prediction": "79.4",
+        "stepNum": 1
+    },
+    "single_squad_dev_8451": {
+        "option": "B",
+        "prediction": "The surviving apse mosaic of the Basilica of Sant'Ambrogio, which shows Christ",
+        "stepNum": 1
+    },
+    "single_squad_dev_8471": {
+        "option": "B",
+        "prediction": "Early Byzantine mosaics in the Middle East",
+        "stepNum": 1
+    },
+    "single_squad_dev_8542": {
+        "option": "B",
+        "prediction": "Microsoft",
+        "stepNum": 1
+    },
+    "single_squad_dev_8552": {
+        "option": "B",
+        "prediction": "New England",
+        "stepNum": 1
+    },
+    "single_squad_dev_8554": {
+        "option": "B",
+        "prediction": "religion of peace, reason, and morality",
+        "stepNum": 1
+    },
+    "single_squad_dev_8561": {
+        "option": "C",
+        "prediction": "the Establishment Clause",
+        "stepNum": 3
+    },
+    "single_squad_dev_8562": {
+        "option": "B",
+        "prediction": "the appeal should be dismissed",
+        "stepNum": 1
+    },
+    "single_squad_dev_8568": {
+        "option": "B",
+        "prediction": "state religion",
+        "stepNum": 1
+    },
+    "single_squad_dev_8581": {
+        "option": "B",
+        "prediction": "Pope Clement VI",
+        "stepNum": 1
+    },
+    "single_squad_dev_8596": {
+        "option": "B",
+        "prediction": "279 million",
+        "stepNum": 1
+    },
+    "single_squad_dev_8604": {
+        "option": "B",
+        "prediction": "Ren\u00e9 Descartes",
+        "stepNum": 1
+    },
+    "single_squad_dev_863": {
+        "option": "B",
+        "prediction": "Si with gold (Au) or with aluminium (Al",
+        "stepNum": 1
+    },
+    "single_squad_dev_8631": {
+        "option": "B",
+        "prediction": "83.9",
+        "stepNum": 1
+    },
+    "single_squad_dev_8636": {
+        "option": "B",
+        "prediction": "a negative campaigning",
+        "stepNum": 1
+    },
+    "single_squad_dev_8669": {
+        "option": "B",
+        "prediction": "Acts 15:29",
+        "stepNum": 1
+    },
+    "single_squad_dev_8683": {
+        "option": "B",
+        "prediction": "War Plan Orange",
+        "stepNum": 1
+    },
+    "single_squad_dev_8698": {
+        "option": "B",
+        "prediction": "General Eisenhower",
+        "stepNum": 1
+    },
+    "single_squad_dev_8705": {
+        "option": "B",
+        "prediction": "Republican",
+        "stepNum": 1
+    },
+    "single_squad_dev_8707": {
+        "option": "B",
+        "prediction": "1969",
+        "stepNum": 1
+    },
+    "single_squad_dev_8709": {
+        "option": "B",
+        "prediction": "Gettysburg",
+        "stepNum": 1
+    },
+    "single_squad_dev_8727": {
+        "option": "B",
+        "prediction": "0.1%",
+        "stepNum": 1
+    },
+    "single_squad_dev_8728": {
+        "option": "B",
+        "prediction": "Jose Antonio N. Carrion",
+        "stepNum": 1
+    },
+    "single_squad_dev_8756": {
+        "option": "B",
+        "prediction": "New Testament",
+        "stepNum": 1
+    },
+    "single_squad_dev_8769": {
+        "option": "B",
+        "prediction": "brachiopods",
+        "stepNum": 1
+    },
+    "single_squad_dev_8773": {
+        "option": "B",
+        "prediction": "Ouachita Mountains",
+        "stepNum": 1
+    },
+    "single_squad_dev_8791": {
+        "option": "B",
+        "prediction": "27.7 million",
+        "stepNum": 1
+    },
+    "single_squad_dev_8793": {
+        "option": "B",
+        "prediction": "It is the nation's only province that touches every other province",
+        "stepNum": 1
+    },
+    "single_squad_dev_8799": {
+        "option": "B",
+        "prediction": "90%",
+        "stepNum": 1
+    },
+    "single_squad_dev_88": {
+        "option": "B",
+        "prediction": "The Observer",
+        "stepNum": 1
+    },
+    "single_squad_dev_8800": {
+        "option": "B",
+        "prediction": "a series of conflicts primarily between ethnic Rakhine Buddhists and Rohingya Muslims in northern Rakhine State, Myanmar",
+        "stepNum": 1
+    },
+    "single_squad_dev_8803": {
+        "option": "B",
+        "prediction": "1061 CE",
+        "stepNum": 1
+    },
+    "single_squad_dev_8810": {
+        "option": "B",
+        "prediction": "by infecting different cells of the body",
+        "stepNum": 1
+    },
+    "single_squad_dev_8816": {
+        "option": "B",
+        "prediction": "infections from being passed from one person to another",
+        "stepNum": 1
+    },
+    "single_squad_dev_8858": {
+        "option": "B",
+        "prediction": "Lord Krishna",
+        "stepNum": 1
+    },
+    "single_squad_dev_8859": {
+        "option": "B",
+        "prediction": "Karnatak",
+        "stepNum": 1
+    },
+    "single_squad_dev_8877": {
+        "option": "B",
+        "prediction": "medieval",
+        "stepNum": 1
+    },
+    "single_squad_dev_8885": {
+        "option": "B",
+        "prediction": "Oregon",
+        "stepNum": 1
+    },
+    "single_squad_dev_897": {
+        "option": "C",
+        "prediction": "Peter Ueberroth",
+        "stepNum": 5
+    },
+    "single_squad_dev_909": {
+        "option": "B",
+        "prediction": "Josef Bican",
+        "stepNum": 1
+    },
+    "single_squad_dev_955": {
+        "option": "B",
+        "prediction": "July 11, 2008",
+        "stepNum": 1
+    },
+    "single_squad_dev_971": {
+        "option": "B",
+        "prediction": "TALF",
+        "stepNum": 1
+    }
+}

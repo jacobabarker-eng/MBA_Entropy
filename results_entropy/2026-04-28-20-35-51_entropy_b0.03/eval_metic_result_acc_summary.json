@@ -1,0 +1,42 @@
+{
+    "multi_step_data": {
+        "acc": 0.288,
+        "em": 0.272,
+        "f1": 0.3607066666666667,
+        "dataset": [
+            "musique",
+            "hotpotqa",
+            "2wikimultihopqa"
+        ]
+    },
+    "single_step_data": {
+        "acc": 0.4566666666666667,
+        "em": 0.3913333333333333,
+        "f1": 0.49066666666666664,
+        "dataset": [
+            "nq",
+            "trivia",
+            "squad"
+        ]
+    },
+    "total_data": {
+        "acc": 0.37233333333333335,
+        "em": 0.33166666666666667,
+        "f1": 0.4256866666666667,
+        "dataset": [
+            "nq",
+            "trivia",
+            "squad",
+            "musique",
+            "hotpotqa",
+            "2wikimultihopqa"
+        ]
+    },
+    "nq_avg_step_num": 1.01,
+    "trivia_avg_step_num": 1.13,
+    "squad_avg_step_num": 1.036,
+    "musique_avg_step_num": 1.188,
+    "hotpotqa_avg_step_num": 1.614,
+    "2wikimultihopqa_avg_step_num": 0.77,
+    "total_avg_step": 1.1246666666666667
+}

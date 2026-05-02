@@ -309,7 +309,7 @@ def official_evaluate_by_dicts(data_name):
         # run the command
         temp_ground_truth_file_path = os.path.join(os.pardir, os.pardir, temp_ground_truth_file_path)
         temp_prediction_file_path = os.path.join(os.pardir, os.pardir, temp_prediction_file_path)
-        temp_output_file_path = os.path.join(base_pred_path, ".temp", uuid.uuid4().hex)
+        temp_output_file_path = os.path.join(os.pardir, os.pardir, base_pred_path, ".temp", uuid.uuid4().hex)
 
         evaluation_directory = os.path.join("official_evaluation", "musique")
         command = (

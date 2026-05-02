@@ -1,0 +1,30 @@
+{
+    "num_arms": 3,
+    "lr": 5e-05,
+    "epochs": 1,
+    "device": "cuda:0",
+    "out_dir": "./results_xxl/",
+    "exp_name": "test",
+    "des": "",
+    "seed": 42,
+    "debug": true,
+    "warmup_ratio": 0.05,
+    "MO": false,
+    "accumulation_steps": 1,
+    "loss_policy": "MSE",
+    "action_policy": "decay_greedy",
+    "explore_rate": 0.1,
+    "online_learning": false,
+    "now": "2026-04-28-16-29-50",
+    "model": "distilbert",
+    "reward_zero": 4.49,
+    "reward_one": 2.3,
+    "reward_multiple": 2.1,
+    "skip_dataset": [
+        "nq",
+        "trivia",
+        "squad"
+    ],
+    "use_binary": false,
+    "generate_model_type": "t5-xl"
+}

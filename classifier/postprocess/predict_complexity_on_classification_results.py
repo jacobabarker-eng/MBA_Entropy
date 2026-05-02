@@ -16,7 +16,7 @@ args = parser.parse_args()
 # your file path to /path_to_classifier/predict/dict_id_pred_results.json
 classification_result_file = args.file_path
 # stepNum_result_file = os.path.join("predictions", args.split, f'ircot_qa_{args.model_name}', 'total', 'stepNum.json')
-stepNum_result_file = "/apdcephfs_cq10/share_1567347/share_info/zivtang/code/Adaptive-RAG/predictions/test/ircot_qa_flan_t5_xl/total/stepNum.json"
+stepNum_result_file = "predictions/test/ircot_qa_flan_t5_xl/total/stepNum.json"
 # output_path = os.path.join("predictions", 'classifier', '/'.join(classification_result_file.split('/')[classification_result_file.split('/').index('model')+1:-2]))
 # output_path = os.path.join("predictions", 'classifier', 'ircot_qa', args.model_name)
 output_path = args.output_path

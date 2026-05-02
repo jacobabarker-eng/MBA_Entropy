@@ -1,0 +1,16 @@
+{
+    "Has_gt_ans_gold_smaple_distribution": {
+        "C": 220,
+        "B": 691,
+        "A": 439
+    },
+    "Has_gt_ans_pred_smaple_distribution": {
+        "B": 808,
+        "C": 538,
+        "A": 4
+    },
+    "no_gt_ans_sample_distribution": {
+        "C": 566,
+        "B": 1084
+    }
+}

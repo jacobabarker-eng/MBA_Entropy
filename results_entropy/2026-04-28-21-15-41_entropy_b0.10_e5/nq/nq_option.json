@@ -1,0 +1,2502 @@
+{
+    "single_nq_dev_1000": {
+        "option": "C",
+        "prediction": "Mick Jagger and Keith Richards",
+        "stepNum": 10
+    },
+    "single_nq_dev_1015": {
+        "option": "B",
+        "prediction": "Arsenal",
+        "stepNum": 1
+    },
+    "single_nq_dev_1021": {
+        "option": "C",
+        "prediction": "Hot",
+        "stepNum": 4
+    },
+    "single_nq_dev_1027": {
+        "option": "C",
+        "prediction": "The Social Security Act of 1935",
+        "stepNum": 3
+    },
+    "single_nq_dev_1031": {
+        "option": "C",
+        "prediction": "2009",
+        "stepNum": 10
+    },
+    "single_nq_dev_1048": {
+        "option": "C",
+        "prediction": "Gilbert Gottfried",
+        "stepNum": 3
+    },
+    "single_nq_dev_1058": {
+        "option": "B",
+        "prediction": "2012",
+        "stepNum": 1
+    },
+    "single_nq_dev_1059": {
+        "option": "B",
+        "prediction": "Brad Pitt",
+        "stepNum": 1
+    },
+    "single_nq_dev_1063": {
+        "option": "B",
+        "prediction": "2016",
+        "stepNum": 1
+    },
+    "single_nq_dev_1070": {
+        "option": "C",
+        "prediction": "Mean Machine",
+        "stepNum": 10
+    },
+    "single_nq_dev_1077": {
+        "option": "C",
+        "prediction": "Ed Brubaker",
+        "stepNum": 4
+    },
+    "single_nq_dev_110": {
+        "option": "C",
+        "prediction": "Mrs. Voorhees",
+        "stepNum": 3
+    },
+    "single_nq_dev_1112": {
+        "option": "C",
+        "prediction": "Sirius channel 207, XM channel 86",
+        "stepNum": 4
+    },
+    "single_nq_dev_1114": {
+        "option": "C",
+        "prediction": "September 9, 1850",
+        "stepNum": 3
+    },
+    "single_nq_dev_1128": {
+        "option": "C",
+        "prediction": "Congress",
+        "stepNum": 10
+    },
+    "single_nq_dev_1152": {
+        "option": "C",
+        "prediction": "1973",
+        "stepNum": 4
+    },
+    "single_nq_dev_1154": {
+        "option": "C",
+        "prediction": "Abraham Tucker",
+        "stepNum": 3
+    },
+    "single_nq_dev_116": {
+        "option": "C",
+        "prediction": "82",
+        "stepNum": 3
+    },
+    "single_nq_dev_1166": {
+        "option": "B",
+        "prediction": "Gone with the Wind",
+        "stepNum": 1
+    },
+    "single_nq_dev_1183": {
+        "option": "C",
+        "prediction": "October 28, 1886",
+        "stepNum": 3
+    },
+    "single_nq_dev_1206": {
+        "option": "C",
+        "prediction": "Wilbur",
+        "stepNum": 5
+    },
+    "single_nq_dev_1222": {
+        "option": "C",
+        "prediction": "yes",
+        "stepNum": 6
+    },
+    "single_nq_dev_1258": {
+        "option": "C",
+        "prediction": "Paul Walker",
+        "stepNum": 10
+    },
+    "single_nq_dev_1283": {
+        "option": "C",
+        "prediction": "sexual reproduction",
+        "stepNum": 4
+    },
+    "single_nq_dev_1286": {
+        "option": "C",
+        "prediction": "Mark Richard Hamill",
+        "stepNum": 3
+    },
+    "single_nq_dev_1288": {
+        "option": "C",
+        "prediction": "When the membrane has a volume of pure water on both sides, water molecules pass in and out in each direction at exactly the same rate. There is no net flow of water through the membrane.",
+        "stepNum": 2
+    },
+    "single_nq_dev_1291": {
+        "option": "B",
+        "prediction": "Gina Rodriguez",
+        "stepNum": 1
+    },
+    "single_nq_dev_1292": {
+        "option": "C",
+        "prediction": "16",
+        "stepNum": 3
+    },
+    "single_nq_dev_1307": {
+        "option": "C",
+        "prediction": "Ebbing, Missouri",
+        "stepNum": 5
+    },
+    "single_nq_dev_1309": {
+        "option": "C",
+        "prediction": "Western civilization in its more strictly defined European sphere traces its roots back to Rome and the Western Mediterranean.",
+        "stepNum": 3
+    },
+    "single_nq_dev_1329": {
+        "option": "B",
+        "prediction": "Margot Robbie",
+        "stepNum": 1
+    },
+    "single_nq_dev_1331": {
+        "option": "C",
+        "prediction": "October 31",
+        "stepNum": 3
+    },
+    "single_nq_dev_1332": {
+        "option": "C",
+        "prediction": "James Pankow",
+        "stepNum": 5
+    },
+    "single_nq_dev_1333": {
+        "option": "C",
+        "prediction": "Mendeleev",
+        "stepNum": 5
+    },
+    "single_nq_dev_1338": {
+        "option": "C",
+        "prediction": "Lanka",
+        "stepNum": 2
+    },
+    "single_nq_dev_1343": {
+        "option": "C",
+        "prediction": "Jack Black",
+        "stepNum": 3
+    },
+    "single_nq_dev_1349": {
+        "option": "B",
+        "prediction": "Battle of Bunker Hill",
+        "stepNum": 1
+    },
+    "single_nq_dev_1351": {
+        "option": "C",
+        "prediction": "Stringer Bell",
+        "stepNum": 8
+    },
+    "single_nq_dev_1354": {
+        "option": "C",
+        "prediction": "Jughead Jones",
+        "stepNum": 10
+    },
+    "single_nq_dev_1387": {
+        "option": "C",
+        "prediction": "Connie Talbot",
+        "stepNum": 3
+    },
+    "single_nq_dev_1401": {
+        "option": "C",
+        "prediction": "Oregon",
+        "stepNum": 3
+    },
+    "single_nq_dev_1404": {
+        "option": "C",
+        "prediction": "Honeybus",
+        "stepNum": 6
+    },
+    "single_nq_dev_1416": {
+        "option": "B",
+        "prediction": "South Carolina Secession Convention",
+        "stepNum": 1
+    },
+    "single_nq_dev_1458": {
+        "option": "C",
+        "prediction": "April 20, 2018",
+        "stepNum": 3
+    },
+    "single_nq_dev_152": {
+        "option": "C",
+        "prediction": "10,000 BC",
+        "stepNum": 2
+    },
+    "single_nq_dev_1532": {
+        "option": "C",
+        "prediction": "The modern steam turbine",
+        "stepNum": 2
+    },
+    "single_nq_dev_1543": {
+        "option": "C",
+        "prediction": "2014",
+        "stepNum": 3
+    },
+    "single_nq_dev_1545": {
+        "option": "C",
+        "prediction": "steam power",
+        "stepNum": 3
+    },
+    "single_nq_dev_1563": {
+        "option": "C",
+        "prediction": "Arabian",
+        "stepNum": 10
+    },
+    "single_nq_dev_1565": {
+        "option": "C",
+        "prediction": "one's environment",
+        "stepNum": 2
+    },
+    "single_nq_dev_1603": {
+        "option": "C",
+        "prediction": "Mount Everest",
+        "stepNum": 3
+    },
+    "single_nq_dev_1612": {
+        "option": "C",
+        "prediction": "proprietor",
+        "stepNum": 3
+    },
+    "single_nq_dev_1640": {
+        "option": "C",
+        "prediction": "William Whewell",
+        "stepNum": 10
+    },
+    "single_nq_dev_1653": {
+        "option": "C",
+        "prediction": "Here We Go Again",
+        "stepNum": 10
+    },
+    "single_nq_dev_1671": {
+        "option": "C",
+        "prediction": "compact hatchback",
+        "stepNum": 2
+    },
+    "single_nq_dev_1680": {
+        "option": "C",
+        "prediction": "L Brands",
+        "stepNum": 3
+    },
+    "single_nq_dev_1693": {
+        "option": "B",
+        "prediction": "Sharon Rooney",
+        "stepNum": 1
+    },
+    "single_nq_dev_1709": {
+        "option": "B",
+        "prediction": "Norway",
+        "stepNum": 1
+    },
+    "single_nq_dev_1720": {
+        "option": "C",
+        "prediction": "Sid Tepper and Roy C. Bennett",
+        "stepNum": 2
+    },
+    "single_nq_dev_1723": {
+        "option": "B",
+        "prediction": "Jeff Gordon",
+        "stepNum": 1
+    },
+    "single_nq_dev_1743": {
+        "option": "C",
+        "prediction": "Bobby Scott and Bob Russell",
+        "stepNum": 3
+    },
+    "single_nq_dev_1744": {
+        "option": "C",
+        "prediction": "2017",
+        "stepNum": 3
+    },
+    "single_nq_dev_1747": {
+        "option": "C",
+        "prediction": "Les",
+        "stepNum": 7
+    },
+    "single_nq_dev_1748": {
+        "option": "B",
+        "prediction": "Judy Garland",
+        "stepNum": 1
+    },
+    "single_nq_dev_1754": {
+        "option": "C",
+        "prediction": "The term \"Windy City\" came into common usage when it was popularized by New York City editor, Charles Dana, in \"The Sun\" during the bidding for the 1893 Columbian Exposition.",
+        "stepNum": 6
+    },
+    "single_nq_dev_1757": {
+        "option": "B",
+        "prediction": "The Beatles: Eight Days a Week",
+        "stepNum": 1
+    },
+    "single_nq_dev_1789": {
+        "option": "C",
+        "prediction": "3 September 1953",
+        "stepNum": 5
+    },
+    "single_nq_dev_1790": {
+        "option": "B",
+        "prediction": "Ten",
+        "stepNum": 1
+    },
+    "single_nq_dev_1809": {
+        "option": "C",
+        "prediction": "two",
+        "stepNum": 2
+    },
+    "single_nq_dev_1815": {
+        "option": "C",
+        "prediction": "Nordic Centre in India",
+        "stepNum": 10
+    },
+    "single_nq_dev_1816": {
+        "option": "C",
+        "prediction": "United Kingdom",
+        "stepNum": 10
+    },
+    "single_nq_dev_1823": {
+        "option": "C",
+        "prediction": "2007",
+        "stepNum": 2
+    },
+    "single_nq_dev_1839": {
+        "option": "C",
+        "prediction": "Chile",
+        "stepNum": 4
+    },
+    "single_nq_dev_1841": {
+        "option": "C",
+        "prediction": "25 to 30 years",
+        "stepNum": 2
+    },
+    "single_nq_dev_1848": {
+        "option": "C",
+        "prediction": "Gurbir Grewal",
+        "stepNum": 4
+    },
+    "single_nq_dev_1881": {
+        "option": "C",
+        "prediction": "Hammurabi",
+        "stepNum": 3
+    },
+    "single_nq_dev_1910": {
+        "option": "C",
+        "prediction": "2001",
+        "stepNum": 10
+    },
+    "single_nq_dev_1919": {
+        "option": "C",
+        "prediction": "New York City",
+        "stepNum": 9
+    },
+    "single_nq_dev_1930": {
+        "option": "C",
+        "prediction": "a cradle",
+        "stepNum": 3
+    },
+    "single_nq_dev_195": {
+        "option": "C",
+        "prediction": "How to Be a Latin Lover",
+        "stepNum": 10
+    },
+    "single_nq_dev_1958": {
+        "option": "C",
+        "prediction": "equilateral triangle",
+        "stepNum": 2
+    },
+    "single_nq_dev_1963": {
+        "option": "C",
+        "prediction": "Branson has long been a popular destination for vacationers from Missouri and neighboring areas.",
+        "stepNum": 6
+    },
+    "single_nq_dev_1965": {
+        "option": "C",
+        "prediction": "John Fane",
+        "stepNum": 2
+    },
+    "single_nq_dev_197": {
+        "option": "B",
+        "prediction": "Tom Felton",
+        "stepNum": 1
+    },
+    "single_nq_dev_1976": {
+        "option": "C",
+        "prediction": "Rob \"Baby-Face\" Burns",
+        "stepNum": 4
+    },
+    "single_nq_dev_1990": {
+        "option": "C",
+        "prediction": "Korea",
+        "stepNum": 2
+    },
+    "single_nq_dev_1996": {
+        "option": "C",
+        "prediction": "Carolina Reaper",
+        "stepNum": 4
+    },
+    "single_nq_dev_2004": {
+        "option": "C",
+        "prediction": "Tyler Grey",
+        "stepNum": 3
+    },
+    "single_nq_dev_2017": {
+        "option": "C",
+        "prediction": "2025",
+        "stepNum": 2
+    },
+    "single_nq_dev_2041": {
+        "option": "C",
+        "prediction": "Guglielmo Marconi",
+        "stepNum": 6
+    },
+    "single_nq_dev_2043": {
+        "option": "C",
+        "prediction": "Reconstruction Era",
+        "stepNum": 5
+    },
+    "single_nq_dev_2047": {
+        "option": "B",
+        "prediction": "Seth MacFarlane",
+        "stepNum": 1
+    },
+    "single_nq_dev_2049": {
+        "option": "C",
+        "prediction": "Floyd",
+        "stepNum": 5
+    },
+    "single_nq_dev_2109": {
+        "option": "C",
+        "prediction": "Zambia",
+        "stepNum": 4
+    },
+    "single_nq_dev_2120": {
+        "option": "C",
+        "prediction": "Bottom",
+        "stepNum": 10
+    },
+    "single_nq_dev_2146": {
+        "option": "C",
+        "prediction": "the Sun Most Down",
+        "stepNum": 10
+    },
+    "single_nq_dev_2171": {
+        "option": "C",
+        "prediction": "James Baldwin",
+        "stepNum": 3
+    },
+    "single_nq_dev_2198": {
+        "option": "C",
+        "prediction": "H. Jon Benjamin",
+        "stepNum": 10
+    },
+    "single_nq_dev_2215": {
+        "option": "C",
+        "prediction": "transcription",
+        "stepNum": 3
+    },
+    "single_nq_dev_2218": {
+        "option": "C",
+        "prediction": "the Tin Woodman",
+        "stepNum": 4
+    },
+    "single_nq_dev_223": {
+        "option": "C",
+        "prediction": "Gwynedd",
+        "stepNum": 10
+    },
+    "single_nq_dev_2232": {
+        "option": "C",
+        "prediction": "the ventricles are contracting",
+        "stepNum": 2
+    },
+    "single_nq_dev_2238": {
+        "option": "C",
+        "prediction": "Buck Moore and Gary Duffy",
+        "stepNum": 10
+    },
+    "single_nq_dev_2273": {
+        "option": "C",
+        "prediction": "equilateral",
+        "stepNum": 10
+    },
+    "single_nq_dev_2280": {
+        "option": "C",
+        "prediction": "kiln",
+        "stepNum": 2
+    },
+    "single_nq_dev_2281": {
+        "option": "C",
+        "prediction": "President Johnson's \"War on Poverty\" speech",
+        "stepNum": 3
+    },
+    "single_nq_dev_2282": {
+        "option": "B",
+        "prediction": "Speaker or, in his absence, by the Deputy Speaker of the Lok Sabha or in his absence,",
+        "stepNum": 1
+    },
+    "single_nq_dev_2295": {
+        "option": "B",
+        "prediction": "Braxton co-wrote \"The One\" with Christopher Wallace, Christian Ward, James Mtume, Jean-Claude Olivier, Kevin Erondu, Sean Combs, and Shaunice Lasha Jones. Erondu produced the track. It is an uptempo song with lyrics about Braxton's love for her partner.",
+        "stepNum": 1
+    },
+    "single_nq_dev_230": {
+        "option": "C",
+        "prediction": "May 31, 2018",
+        "stepNum": 3
+    },
+    "single_nq_dev_2305": {
+        "option": "C",
+        "prediction": "The show has fifty-two taping days a year.",
+        "stepNum": 4
+    },
+    "single_nq_dev_2318": {
+        "option": "B",
+        "prediction": "Boris Gelfand",
+        "stepNum": 1
+    },
+    "single_nq_dev_2324": {
+        "option": "C",
+        "prediction": "Ali Tamposi",
+        "stepNum": 2
+    },
+    "single_nq_dev_2338": {
+        "option": "C",
+        "prediction": "Brooklyn, New York City",
+        "stepNum": 8
+    },
+    "single_nq_dev_2354": {
+        "option": "C",
+        "prediction": "2013",
+        "stepNum": 10
+    },
+    "single_nq_dev_2367": {
+        "option": "B",
+        "prediction": "1998",
+        "stepNum": 1
+    },
+    "single_nq_dev_2371": {
+        "option": "B",
+        "prediction": "Chloe Kohanski",
+        "stepNum": 1
+    },
+    "single_nq_dev_2374": {
+        "option": "C",
+        "prediction": "18",
+        "stepNum": 5
+    },
+    "single_nq_dev_2380": {
+        "option": "C",
+        "prediction": "Anita Ward",
+        "stepNum": 9
+    },
+    "single_nq_dev_2401": {
+        "option": "C",
+        "prediction": "Digestion",
+        "stepNum": 10
+    },
+    "single_nq_dev_2402": {
+        "option": "C",
+        "prediction": "Yankees",
+        "stepNum": 3
+    },
+    "single_nq_dev_2404": {
+        "option": "C",
+        "prediction": "midnight",
+        "stepNum": 3
+    },
+    "single_nq_dev_2408": {
+        "option": "C",
+        "prediction": "A.O. Hume",
+        "stepNum": 10
+    },
+    "single_nq_dev_2418": {
+        "option": "B",
+        "prediction": "Monty Don",
+        "stepNum": 1
+    },
+    "single_nq_dev_2420": {
+        "option": "C",
+        "prediction": "Noah Ringer",
+        "stepNum": 3
+    },
+    "single_nq_dev_2427": {
+        "option": "B",
+        "prediction": "Zazie Beetz",
+        "stepNum": 1
+    },
+    "single_nq_dev_2442": {
+        "option": "C",
+        "prediction": "1092",
+        "stepNum": 10
+    },
+    "single_nq_dev_245": {
+        "option": "B",
+        "prediction": "Dulquer Salmaan",
+        "stepNum": 1
+    },
+    "single_nq_dev_2461": {
+        "option": "B",
+        "prediction": "South Carolina Gamecocks",
+        "stepNum": 1
+    },
+    "single_nq_dev_2481": {
+        "option": "C",
+        "prediction": "Central and Eastern Europe",
+        "stepNum": 2
+    },
+    "single_nq_dev_2503": {
+        "option": "C",
+        "prediction": "Uniprix Stadium",
+        "stepNum": 3
+    },
+    "single_nq_dev_2533": {
+        "option": "C",
+        "prediction": "Peanut butter and jelly sandwich",
+        "stepNum": 3
+    },
+    "single_nq_dev_2534": {
+        "option": "C",
+        "prediction": "Nov. 12, 2014",
+        "stepNum": 10
+    },
+    "single_nq_dev_2558": {
+        "option": "C",
+        "prediction": "Garry Chalk",
+        "stepNum": 3
+    },
+    "single_nq_dev_2563": {
+        "option": "C",
+        "prediction": "Western Front",
+        "stepNum": 4
+    },
+    "single_nq_dev_2571": {
+        "option": "B",
+        "prediction": "New York Giants",
+        "stepNum": 1
+    },
+    "single_nq_dev_2576": {
+        "option": "C",
+        "prediction": "The well-acted \"A Beautiful Mind\" is",
+        "stepNum": 10
+    },
+    "single_nq_dev_2604": {
+        "option": "C",
+        "prediction": "English author Edward Bulwer-Lytton",
+        "stepNum": 3
+    },
+    "single_nq_dev_2615": {
+        "option": "C",
+        "prediction": "Jeanne Calment",
+        "stepNum": 10
+    },
+    "single_nq_dev_2639": {
+        "option": "C",
+        "prediction": "every five years",
+        "stepNum": 2
+    },
+    "single_nq_dev_2640": {
+        "option": "C",
+        "prediction": "1888",
+        "stepNum": 4
+    },
+    "single_nq_dev_2645": {
+        "option": "C",
+        "prediction": "The Walk of Fame is administered by the Hollywood Chamber of Commerce and maintained by the self-financing Hollywood Historic Trust",
+        "stepNum": 3
+    },
+    "single_nq_dev_2647": {
+        "option": "C",
+        "prediction": "Latrice Royale",
+        "stepNum": 3
+    },
+    "single_nq_dev_2652": {
+        "option": "C",
+        "prediction": "Winnie-the-Pooh (1926)",
+        "stepNum": 4
+    },
+    "single_nq_dev_2660": {
+        "option": "C",
+        "prediction": "Alaska pollock",
+        "stepNum": 2
+    },
+    "single_nq_dev_2677": {
+        "option": "C",
+        "prediction": "Patriots",
+        "stepNum": 10
+    },
+    "single_nq_dev_269": {
+        "option": "B",
+        "prediction": "Del the Funky Homosapien",
+        "stepNum": 1
+    },
+    "single_nq_dev_2692": {
+        "option": "C",
+        "prediction": "Paul Carrack",
+        "stepNum": 4
+    },
+    "single_nq_dev_2703": {
+        "option": "B",
+        "prediction": "Linda Davis",
+        "stepNum": 1
+    },
+    "single_nq_dev_2708": {
+        "option": "C",
+        "prediction": "2018",
+        "stepNum": 10
+    },
+    "single_nq_dev_2721": {
+        "option": "C",
+        "prediction": "Buzz Aldrin",
+        "stepNum": 10
+    },
+    "single_nq_dev_2733": {
+        "option": "C",
+        "prediction": "Iago",
+        "stepNum": 4
+    },
+    "single_nq_dev_2739": {
+        "option": "C",
+        "prediction": "Qatar",
+        "stepNum": 7
+    },
+    "single_nq_dev_274": {
+        "option": "C",
+        "prediction": "larger states",
+        "stepNum": 3
+    },
+    "single_nq_dev_2782": {
+        "option": "B",
+        "prediction": "1919",
+        "stepNum": 1
+    },
+    "single_nq_dev_2789": {
+        "option": "C",
+        "prediction": "Hilda Bruce-Potter",
+        "stepNum": 4
+    },
+    "single_nq_dev_2793": {
+        "option": "C",
+        "prediction": "The Three Degrees",
+        "stepNum": 10
+    },
+    "single_nq_dev_2815": {
+        "option": "C",
+        "prediction": "Super Bowl XXX",
+        "stepNum": 3
+    },
+    "single_nq_dev_2821": {
+        "option": "C",
+        "prediction": "a veil of consecration, longer and fuller, is used by some orders for final profession of solemn vows. Nuns are the female counterparts of monks, and many monastic orders of women have retained the veil",
+        "stepNum": 3
+    },
+    "single_nq_dev_2822": {
+        "option": "C",
+        "prediction": "1955",
+        "stepNum": 2
+    },
+    "single_nq_dev_2824": {
+        "option": "B",
+        "prediction": "Asuka",
+        "stepNum": 1
+    },
+    "single_nq_dev_2826": {
+        "option": "C",
+        "prediction": "five",
+        "stepNum": 10
+    },
+    "single_nq_dev_2837": {
+        "option": "B",
+        "prediction": "Danica McKellar",
+        "stepNum": 1
+    },
+    "single_nq_dev_2857": {
+        "option": "C",
+        "prediction": "Michael Peterson",
+        "stepNum": 10
+    },
+    "single_nq_dev_2894": {
+        "option": "B",
+        "prediction": "Nancy Birtwhistle",
+        "stepNum": 1
+    },
+    "single_nq_dev_2904": {
+        "option": "C",
+        "prediction": "1979",
+        "stepNum": 4
+    },
+    "single_nq_dev_2905": {
+        "option": "C",
+        "prediction": "Sarah Wildor",
+        "stepNum": 3
+    },
+    "single_nq_dev_2918": {
+        "option": "B",
+        "prediction": "Green Bay Packers",
+        "stepNum": 1
+    },
+    "single_nq_dev_2928": {
+        "option": "C",
+        "prediction": "July 29",
+        "stepNum": 5
+    },
+    "single_nq_dev_2940": {
+        "option": "C",
+        "prediction": "a young boy named",
+        "stepNum": 10
+    },
+    "single_nq_dev_2977": {
+        "option": "C",
+        "prediction": "Demetrius",
+        "stepNum": 10
+    },
+    "single_nq_dev_2978": {
+        "option": "C",
+        "prediction": "James Franco",
+        "stepNum": 10
+    },
+    "single_nq_dev_298": {
+        "option": "C",
+        "prediction": "eleven",
+        "stepNum": 2
+    },
+    "single_nq_dev_2985": {
+        "option": "C",
+        "prediction": "Johnny Nash",
+        "stepNum": 4
+    },
+    "single_nq_dev_3010": {
+        "option": "C",
+        "prediction": "Napoleon",
+        "stepNum": 10
+    },
+    "single_nq_dev_3011": {
+        "option": "C",
+        "prediction": "Joe Mantegna",
+        "stepNum": 3
+    },
+    "single_nq_dev_3026": {
+        "option": "C",
+        "prediction": "the United States, automobile model-year sales traditionally begin with the fourth quarter of the preceding year",
+        "stepNum": 2
+    },
+    "single_nq_dev_3040": {
+        "option": "C",
+        "prediction": "John B. Watson and his graduate student, Rosalie Rayner",
+        "stepNum": 4
+    },
+    "single_nq_dev_3056": {
+        "option": "B",
+        "prediction": "2018",
+        "stepNum": 1
+    },
+    "single_nq_dev_3062": {
+        "option": "C",
+        "prediction": "Sediment",
+        "stepNum": 3
+    },
+    "single_nq_dev_3081": {
+        "option": "C",
+        "prediction": "November 7, 2017",
+        "stepNum": 6
+    },
+    "single_nq_dev_3082": {
+        "option": "C",
+        "prediction": "1920",
+        "stepNum": 2
+    },
+    "single_nq_dev_3085": {
+        "option": "B",
+        "prediction": "Noam Kaniel",
+        "stepNum": 1
+    },
+    "single_nq_dev_3088": {
+        "option": "C",
+        "prediction": "strength",
+        "stepNum": 3
+    },
+    "single_nq_dev_3107": {
+        "option": "C",
+        "prediction": "Big Daddy Kane",
+        "stepNum": 3
+    },
+    "single_nq_dev_314": {
+        "option": "B",
+        "prediction": "Colonel Reginald Dyer",
+        "stepNum": 1
+    },
+    "single_nq_dev_3144": {
+        "option": "B",
+        "prediction": "Meet Bros, Arijit Singh, and Neha Kakkar",
+        "stepNum": 1
+    },
+    "single_nq_dev_315": {
+        "option": "C",
+        "prediction": "women",
+        "stepNum": 3
+    },
+    "single_nq_dev_3152": {
+        "option": "C",
+        "prediction": "The Social Security Act of 1935",
+        "stepNum": 3
+    },
+    "single_nq_dev_3168": {
+        "option": "C",
+        "prediction": "the Confederate States Army",
+        "stepNum": 10
+    },
+    "single_nq_dev_3171": {
+        "option": "C",
+        "prediction": "six",
+        "stepNum": 10
+    },
+    "single_nq_dev_3201": {
+        "option": "C",
+        "prediction": "August 3, 2012",
+        "stepNum": 10
+    },
+    "single_nq_dev_322": {
+        "option": "B",
+        "prediction": "France",
+        "stepNum": 1
+    },
+    "single_nq_dev_324": {
+        "option": "C",
+        "prediction": "private and non-federal public sources",
+        "stepNum": 10
+    },
+    "single_nq_dev_3249": {
+        "option": "C",
+        "prediction": "highly energetic solar radiation",
+        "stepNum": 3
+    },
+    "single_nq_dev_3250": {
+        "option": "B",
+        "prediction": "Buckingham Palace",
+        "stepNum": 1
+    },
+    "single_nq_dev_3261": {
+        "option": "C",
+        "prediction": "2018",
+        "stepNum": 3
+    },
+    "single_nq_dev_3269": {
+        "option": "C",
+        "prediction": "H. Jon Benjamin",
+        "stepNum": 3
+    },
+    "single_nq_dev_328": {
+        "option": "C",
+        "prediction": "Jigsaw",
+        "stepNum": 10
+    },
+    "single_nq_dev_3294": {
+        "option": "C",
+        "prediction": "Secretariat",
+        "stepNum": 3
+    },
+    "single_nq_dev_3295": {
+        "option": "B",
+        "prediction": "G\u00f6ransson",
+        "stepNum": 1
+    },
+    "single_nq_dev_33": {
+        "option": "B",
+        "prediction": "England",
+        "stepNum": 1
+    },
+    "single_nq_dev_3302": {
+        "option": "C",
+        "prediction": "States",
+        "stepNum": 3
+    },
+    "single_nq_dev_3310": {
+        "option": "C",
+        "prediction": "In 2008, the Stars ended their affiliation with the American Hockey League (AHL)'s Iowa Stars as their primary minor league affiliate, expecting to announce the formation of a new minor league expansion team, the Texas Stars, at the beginning of the 2009\u201310 season.",
+        "stepNum": 3
+    },
+    "single_nq_dev_3313": {
+        "option": "C",
+        "prediction": "Brian's Got a Brand New Bag",
+        "stepNum": 4
+    },
+    "single_nq_dev_332": {
+        "option": "B",
+        "prediction": "Chelsea",
+        "stepNum": 1
+    },
+    "single_nq_dev_3330": {
+        "option": "C",
+        "prediction": "orthostatic hypotension",
+        "stepNum": 3
+    },
+    "single_nq_dev_3333": {
+        "option": "C",
+        "prediction": "18",
+        "stepNum": 3
+    },
+    "single_nq_dev_3336": {
+        "option": "C",
+        "prediction": "5",
+        "stepNum": 2
+    },
+    "single_nq_dev_3346": {
+        "option": "B",
+        "prediction": "1962",
+        "stepNum": 1
+    },
+    "single_nq_dev_3363": {
+        "option": "C",
+        "prediction": "December 15, 2017",
+        "stepNum": 3
+    },
+    "single_nq_dev_337": {
+        "option": "B",
+        "prediction": "Matthew Goode",
+        "stepNum": 1
+    },
+    "single_nq_dev_3392": {
+        "option": "C",
+        "prediction": "Large Magellanic Cloud",
+        "stepNum": 2
+    },
+    "single_nq_dev_3394": {
+        "option": "C",
+        "prediction": "Clayne Crawford",
+        "stepNum": 5
+    },
+    "single_nq_dev_3413": {
+        "option": "C",
+        "prediction": "Yamato dynasty",
+        "stepNum": 6
+    },
+    "single_nq_dev_3423": {
+        "option": "B",
+        "prediction": "Seth MacFarlane",
+        "stepNum": 1
+    },
+    "single_nq_dev_3465": {
+        "option": "C",
+        "prediction": "Colin O'Donoghue",
+        "stepNum": 2
+    },
+    "single_nq_dev_3477": {
+        "option": "B",
+        "prediction": "Jessie Ware",
+        "stepNum": 1
+    },
+    "single_nq_dev_3478": {
+        "option": "C",
+        "prediction": "Kamloops, British Columbia, Canada",
+        "stepNum": 5
+    },
+    "single_nq_dev_3490": {
+        "option": "B",
+        "prediction": "Superblue",
+        "stepNum": 1
+    },
+    "single_nq_dev_3504": {
+        "option": "C",
+        "prediction": "Bruce Willis",
+        "stepNum": 4
+    },
+    "single_nq_dev_3511": {
+        "option": "C",
+        "prediction": "24",
+        "stepNum": 3
+    },
+    "single_nq_dev_3521": {
+        "option": "C",
+        "prediction": "Murphy",
+        "stepNum": 4
+    },
+    "single_nq_dev_3523": {
+        "option": "B",
+        "prediction": "Will Ferrell",
+        "stepNum": 1
+    },
+    "single_nq_dev_3536": {
+        "option": "C",
+        "prediction": "Czech",
+        "stepNum": 10
+    },
+    "single_nq_dev_3569": {
+        "option": "C",
+        "prediction": "Qatar",
+        "stepNum": 4
+    },
+    "single_nq_dev_3582": {
+        "option": "B",
+        "prediction": "Kevin Skinner",
+        "stepNum": 1
+    },
+    "single_nq_dev_3599": {
+        "option": "C",
+        "prediction": "June 23, 2009.",
+        "stepNum": 10
+    },
+    "single_nq_dev_3604": {
+        "option": "C",
+        "prediction": "Harrison Ford",
+        "stepNum": 3
+    },
+    "single_nq_dev_3618": {
+        "option": "B",
+        "prediction": "Bayern Munich",
+        "stepNum": 1
+    },
+    "single_nq_dev_363": {
+        "option": "C",
+        "prediction": "12 June 2009",
+        "stepNum": 2
+    },
+    "single_nq_dev_3668": {
+        "option": "C",
+        "prediction": "Dusty Springfield",
+        "stepNum": 7
+    },
+    "single_nq_dev_3676": {
+        "option": "C",
+        "prediction": "er",
+        "stepNum": 3
+    },
+    "single_nq_dev_3685": {
+        "option": "C",
+        "prediction": "less susceptible for overheating for a given total weight",
+        "stepNum": 2
+    },
+    "single_nq_dev_3698": {
+        "option": "C",
+        "prediction": "Timbaland",
+        "stepNum": 5
+    },
+    "single_nq_dev_3702": {
+        "option": "C",
+        "prediction": "Paul Simon",
+        "stepNum": 5
+    },
+    "single_nq_dev_3713": {
+        "option": "C",
+        "prediction": "Luka",
+        "stepNum": 6
+    },
+    "single_nq_dev_3718": {
+        "option": "C",
+        "prediction": "St James's Palace",
+        "stepNum": 10
+    },
+    "single_nq_dev_3720": {
+        "option": "C",
+        "prediction": "Gene Lockhart",
+        "stepNum": 10
+    },
+    "single_nq_dev_3735": {
+        "option": "C",
+        "prediction": "Jason George",
+        "stepNum": 5
+    },
+    "single_nq_dev_3744": {
+        "option": "C",
+        "prediction": "Harsh Vardhan",
+        "stepNum": 3
+    },
+    "single_nq_dev_3753": {
+        "option": "C",
+        "prediction": "5",
+        "stepNum": 10
+    },
+    "single_nq_dev_3755": {
+        "option": "C",
+        "prediction": "1997",
+        "stepNum": 3
+    },
+    "single_nq_dev_3775": {
+        "option": "C",
+        "prediction": "It was first published in October 1917",
+        "stepNum": 3
+    },
+    "single_nq_dev_3779": {
+        "option": "C",
+        "prediction": "In the late 17th century, Spain sent the first missionaries into today's Baja California,",
+        "stepNum": 10
+    },
+    "single_nq_dev_3801": {
+        "option": "B",
+        "prediction": "Yvonne Strahovski",
+        "stepNum": 1
+    },
+    "single_nq_dev_3844": {
+        "option": "C",
+        "prediction": "water",
+        "stepNum": 2
+    },
+    "single_nq_dev_3854": {
+        "option": "C",
+        "prediction": "Adjective",
+        "stepNum": 5
+    },
+    "single_nq_dev_3872": {
+        "option": "C",
+        "prediction": "September 11, 2001",
+        "stepNum": 10
+    },
+    "single_nq_dev_3873": {
+        "option": "C",
+        "prediction": "Nashville",
+        "stepNum": 2
+    },
+    "single_nq_dev_3893": {
+        "option": "C",
+        "prediction": "1949",
+        "stepNum": 3
+    },
+    "single_nq_dev_3900": {
+        "option": "C",
+        "prediction": "Maya Angelou",
+        "stepNum": 3
+    },
+    "single_nq_dev_3920": {
+        "option": "C",
+        "prediction": "Mississippi",
+        "stepNum": 2
+    },
+    "single_nq_dev_3929": {
+        "option": "C",
+        "prediction": "New England Patriots",
+        "stepNum": 3
+    },
+    "single_nq_dev_3931": {
+        "option": "C",
+        "prediction": "John Wycliffe",
+        "stepNum": 4
+    },
+    "single_nq_dev_3934": {
+        "option": "C",
+        "prediction": "National Cemetery System",
+        "stepNum": 6
+    },
+    "single_nq_dev_3943": {
+        "option": "C",
+        "prediction": "Robert Oppenheimer",
+        "stepNum": 10
+    },
+    "single_nq_dev_3962": {
+        "option": "C",
+        "prediction": "Propolis",
+        "stepNum": 10
+    },
+    "single_nq_dev_3994": {
+        "option": "C",
+        "prediction": "Jules Cottin",
+        "stepNum": 10
+    },
+    "single_nq_dev_4028": {
+        "option": "C",
+        "prediction": "Lenore",
+        "stepNum": 6
+    },
+    "single_nq_dev_4054": {
+        "option": "C",
+        "prediction": "late 1890s",
+        "stepNum": 3
+    },
+    "single_nq_dev_4061": {
+        "option": "C",
+        "prediction": "1970",
+        "stepNum": 4
+    },
+    "single_nq_dev_4069": {
+        "option": "C",
+        "prediction": "Beauty and the Beast () is a fairy tale written by French novelist Gabrielle-Suzanne Barbot de Villeneuve and published in 1740 in \"La Jeune Am\u00e9ricaine et les contes marins\" (\"The Young American and Marine Tales\").",
+        "stepNum": 5
+    },
+    "single_nq_dev_4109": {
+        "option": "C",
+        "prediction": "Christopher Walken",
+        "stepNum": 10
+    },
+    "single_nq_dev_4172": {
+        "option": "C",
+        "prediction": "Beijing",
+        "stepNum": 3
+    },
+    "single_nq_dev_4178": {
+        "option": "C",
+        "prediction": "1965",
+        "stepNum": 5
+    },
+    "single_nq_dev_4189": {
+        "option": "C",
+        "prediction": "Samantha Barks",
+        "stepNum": 3
+    },
+    "single_nq_dev_420": {
+        "option": "C",
+        "prediction": "East Bengal",
+        "stepNum": 2
+    },
+    "single_nq_dev_4213": {
+        "option": "C",
+        "prediction": "Republic of the Congo",
+        "stepNum": 5
+    },
+    "single_nq_dev_4222": {
+        "option": "C",
+        "prediction": "1996",
+        "stepNum": 3
+    },
+    "single_nq_dev_4227": {
+        "option": "C",
+        "prediction": "The acceleration phase",
+        "stepNum": 3
+    },
+    "single_nq_dev_4237": {
+        "option": "C",
+        "prediction": "February 20, 2017",
+        "stepNum": 2
+    },
+    "single_nq_dev_4247": {
+        "option": "C",
+        "prediction": "white",
+        "stepNum": 5
+    },
+    "single_nq_dev_4282": {
+        "option": "C",
+        "prediction": "Aconcagua",
+        "stepNum": 7
+    },
+    "single_nq_dev_4287": {
+        "option": "C",
+        "prediction": "United Nations",
+        "stepNum": 3
+    },
+    "single_nq_dev_4288": {
+        "option": "C",
+        "prediction": "Object language",
+        "stepNum": 3
+    },
+    "single_nq_dev_4292": {
+        "option": "C",
+        "prediction": "Macaulay Culkin",
+        "stepNum": 3
+    },
+    "single_nq_dev_4295": {
+        "option": "C",
+        "prediction": "Mark Lowry",
+        "stepNum": 10
+    },
+    "single_nq_dev_4302": {
+        "option": "C",
+        "prediction": "wars, internal struggles, and economic failure",
+        "stepNum": 1
+    },
+    "single_nq_dev_4314": {
+        "option": "B",
+        "prediction": "Steven Houghton",
+        "stepNum": 1
+    },
+    "single_nq_dev_4346": {
+        "option": "C",
+        "prediction": "Smokey",
+        "stepNum": 4
+    },
+    "single_nq_dev_4356": {
+        "option": "C",
+        "prediction": "esophagus",
+        "stepNum": 3
+    },
+    "single_nq_dev_4363": {
+        "option": "C",
+        "prediction": "energy intensity",
+        "stepNum": 3
+    },
+    "single_nq_dev_4366": {
+        "option": "C",
+        "prediction": "streptococcal infection",
+        "stepNum": 3
+    },
+    "single_nq_dev_4376": {
+        "option": "C",
+        "prediction": "September 1, 1986",
+        "stepNum": 3
+    },
+    "single_nq_dev_4377": {
+        "option": "C",
+        "prediction": "French had \"complete success\" on both banks of the Somme, as did the British from Maricourt on the army boundary, where XIII Corps took Montauban and reached all its objectives and XV Corps captured Mametz and isolated Fricourt.",
+        "stepNum": 10
+    },
+    "single_nq_dev_4392": {
+        "option": "C",
+        "prediction": "expanding nozzle",
+        "stepNum": 3
+    },
+    "single_nq_dev_44": {
+        "option": "B",
+        "prediction": "Roger Miller",
+        "stepNum": 1
+    },
+    "single_nq_dev_4410": {
+        "option": "C",
+        "prediction": "compound",
+        "stepNum": 3
+    },
+    "single_nq_dev_4413": {
+        "option": "C",
+        "prediction": "Menander I",
+        "stepNum": 3
+    },
+    "single_nq_dev_4415": {
+        "option": "C",
+        "prediction": "19th century",
+        "stepNum": 7
+    },
+    "single_nq_dev_4418": {
+        "option": "C",
+        "prediction": "John Barrymore",
+        "stepNum": 4
+    },
+    "single_nq_dev_4443": {
+        "option": "C",
+        "prediction": "Dennis DeYoung",
+        "stepNum": 10
+    },
+    "single_nq_dev_4444": {
+        "option": "C",
+        "prediction": "Kim Zolciak",
+        "stepNum": 6
+    },
+    "single_nq_dev_4453": {
+        "option": "B",
+        "prediction": "Roger Moore",
+        "stepNum": 1
+    },
+    "single_nq_dev_4456": {
+        "option": "B",
+        "prediction": "Sunil Dutt",
+        "stepNum": 1
+    },
+    "single_nq_dev_4464": {
+        "option": "B",
+        "prediction": "The Observer",
+        "stepNum": 1
+    },
+    "single_nq_dev_449": {
+        "option": "C",
+        "prediction": "Lacey Turner",
+        "stepNum": 10
+    },
+    "single_nq_dev_4501": {
+        "option": "C",
+        "prediction": "goat",
+        "stepNum": 10
+    },
+    "single_nq_dev_4504": {
+        "option": "C",
+        "prediction": "sun's circle",
+        "stepNum": 2
+    },
+    "single_nq_dev_4518": {
+        "option": "B",
+        "prediction": "2008",
+        "stepNum": 1
+    },
+    "single_nq_dev_4528": {
+        "option": "C",
+        "prediction": "As of the 2010 United States Census, the Korean population of Queens was 64,107, representing the largest municipality in the United States with a density of at least 500 Korean Americans \"per square mile\"; while the Korean population of Nassau County had increased by nearly two-thirds to approximately 14,000 over one decade since the 2000 Census.",
+        "stepNum": 4
+    },
+    "single_nq_dev_455": {
+        "option": "C",
+        "prediction": "1956",
+        "stepNum": 2
+    },
+    "single_nq_dev_4563": {
+        "option": "B",
+        "prediction": "April 10, 1981",
+        "stepNum": 1
+    },
+    "single_nq_dev_4566": {
+        "option": "C",
+        "prediction": "On September 20, 2017, E! revealed that the seventh season will premiere on November 1, 2017.",
+        "stepNum": 2
+    },
+    "single_nq_dev_4599": {
+        "option": "C",
+        "prediction": "a series of religious wars sanctioned by the Latin Church in the medieval period.",
+        "stepNum": 10
+    },
+    "single_nq_dev_4603": {
+        "option": "C",
+        "prediction": "Irene Dunne",
+        "stepNum": 3
+    },
+    "single_nq_dev_4631": {
+        "option": "B",
+        "prediction": "Stephan Jenkins",
+        "stepNum": 1
+    },
+    "single_nq_dev_4634": {
+        "option": "B",
+        "prediction": "Sundance Head",
+        "stepNum": 1
+    },
+    "single_nq_dev_4635": {
+        "option": "C",
+        "prediction": "Dorothy Dwan",
+        "stepNum": 6
+    },
+    "single_nq_dev_4637": {
+        "option": "C",
+        "prediction": "Adam Driver",
+        "stepNum": 3
+    },
+    "single_nq_dev_4645": {
+        "option": "C",
+        "prediction": "colonel",
+        "stepNum": 2
+    },
+    "single_nq_dev_4655": {
+        "option": "C",
+        "prediction": "2015",
+        "stepNum": 2
+    },
+    "single_nq_dev_4658": {
+        "option": "C",
+        "prediction": "Jeremy Irons",
+        "stepNum": 10
+    },
+    "single_nq_dev_4664": {
+        "option": "C",
+        "prediction": "wars and starvation in mainland China, invasion from various foreign countries, as well as problems resulting from political corruption",
+        "stepNum": 8
+    },
+    "single_nq_dev_4686": {
+        "option": "C",
+        "prediction": "1977",
+        "stepNum": 2
+    },
+    "single_nq_dev_4703": {
+        "option": "C",
+        "prediction": "endothelial cells",
+        "stepNum": 2
+    },
+    "single_nq_dev_4716": {
+        "option": "B",
+        "prediction": "19 April 1984",
+        "stepNum": 1
+    },
+    "single_nq_dev_4717": {
+        "option": "C",
+        "prediction": "Tasman Sea",
+        "stepNum": 5
+    },
+    "single_nq_dev_4720": {
+        "option": "C",
+        "prediction": "There are 600 recognized First Nations governments or bands, encompassing a total of 1,525,565 people.",
+        "stepNum": 4
+    },
+    "single_nq_dev_4743": {
+        "option": "B",
+        "prediction": "Aretha Franklin",
+        "stepNum": 1
+    },
+    "single_nq_dev_478": {
+        "option": "C",
+        "prediction": "1988",
+        "stepNum": 3
+    },
+    "single_nq_dev_4795": {
+        "option": "C",
+        "prediction": "South Bay",
+        "stepNum": 2
+    },
+    "single_nq_dev_4805": {
+        "option": "C",
+        "prediction": "November 2008",
+        "stepNum": 2
+    },
+    "single_nq_dev_4812": {
+        "option": "C",
+        "prediction": "Fred",
+        "stepNum": 2
+    },
+    "single_nq_dev_4813": {
+        "option": "C",
+        "prediction": "George Strait",
+        "stepNum": 10
+    },
+    "single_nq_dev_4818": {
+        "option": "C",
+        "prediction": "Naxalite\u2013Maoist insurgency vast territory (around half of India's 29 states) with hundreds of people being killed annually in clashes between the CPI-Maoists and the government every year since 2005.",
+        "stepNum": 3
+    },
+    "single_nq_dev_4842": {
+        "option": "C",
+        "prediction": "North American Plate",
+        "stepNum": 2
+    },
+    "single_nq_dev_4846": {
+        "option": "C",
+        "prediction": "30,000",
+        "stepNum": 6
+    },
+    "single_nq_dev_4882": {
+        "option": "C",
+        "prediction": "Roberta Flack",
+        "stepNum": 2
+    },
+    "single_nq_dev_4886": {
+        "option": "C",
+        "prediction": "Tom Hanks",
+        "stepNum": 5
+    },
+    "single_nq_dev_4897": {
+        "option": "C",
+        "prediction": "Albert Einstein",
+        "stepNum": 4
+    },
+    "single_nq_dev_4926": {
+        "option": "C",
+        "prediction": "October 28, 1886",
+        "stepNum": 3
+    },
+    "single_nq_dev_4934": {
+        "option": "B",
+        "prediction": "Robert Duvall",
+        "stepNum": 1
+    },
+    "single_nq_dev_4950": {
+        "option": "C",
+        "prediction": "Socialist Party USA",
+        "stepNum": 4
+    },
+    "single_nq_dev_4951": {
+        "option": "C",
+        "prediction": "Dwayne Johnson",
+        "stepNum": 10
+    },
+    "single_nq_dev_4955": {
+        "option": "C",
+        "prediction": "No publication date has been officially announced",
+        "stepNum": 2
+    },
+    "single_nq_dev_4956": {
+        "option": "C",
+        "prediction": "Vince Gill",
+        "stepNum": 10
+    },
+    "single_nq_dev_4993": {
+        "option": "C",
+        "prediction": "plate tectonics",
+        "stepNum": 4
+    },
+    "single_nq_dev_4995": {
+        "option": "C",
+        "prediction": "Rachel Hunter",
+        "stepNum": 3
+    },
+    "single_nq_dev_501": {
+        "option": "C",
+        "prediction": "Tertullian",
+        "stepNum": 4
+    },
+    "single_nq_dev_5032": {
+        "option": "C",
+        "prediction": "Vice President of the United States",
+        "stepNum": 10
+    },
+    "single_nq_dev_5039": {
+        "option": "C",
+        "prediction": "2018",
+        "stepNum": 10
+    },
+    "single_nq_dev_5041": {
+        "option": "B",
+        "prediction": "2018",
+        "stepNum": 1
+    },
+    "single_nq_dev_5046": {
+        "option": "C",
+        "prediction": "Bhaktha Chetha",
+        "stepNum": 10
+    },
+    "single_nq_dev_5047": {
+        "option": "C",
+        "prediction": "1990s",
+        "stepNum": 2
+    },
+    "single_nq_dev_5055": {
+        "option": "C",
+        "prediction": "late 1960s",
+        "stepNum": 5
+    },
+    "single_nq_dev_5060": {
+        "option": "B",
+        "prediction": "Lucky",
+        "stepNum": 1
+    },
+    "single_nq_dev_5090": {
+        "option": "C",
+        "prediction": "the stomach",
+        "stepNum": 2
+    },
+    "single_nq_dev_5094": {
+        "option": "C",
+        "prediction": "Chicago",
+        "stepNum": 3
+    },
+    "single_nq_dev_5111": {
+        "option": "B",
+        "prediction": "Ringling Brothers Circus",
+        "stepNum": 1
+    },
+    "single_nq_dev_5127": {
+        "option": "C",
+        "prediction": "April 15, 1964",
+        "stepNum": 10
+    },
+    "single_nq_dev_5139": {
+        "option": "C",
+        "prediction": "October 1, 2015",
+        "stepNum": 2
+    },
+    "single_nq_dev_5143": {
+        "option": "C",
+        "prediction": "229",
+        "stepNum": 3
+    },
+    "single_nq_dev_5161": {
+        "option": "C",
+        "prediction": "ten",
+        "stepNum": 2
+    },
+    "single_nq_dev_5170": {
+        "option": "C",
+        "prediction": "1931",
+        "stepNum": 3
+    },
+    "single_nq_dev_518": {
+        "option": "C",
+        "prediction": "After me, the deluge will come",
+        "stepNum": 10
+    },
+    "single_nq_dev_5202": {
+        "option": "C",
+        "prediction": "James Earl Jones",
+        "stepNum": 3
+    },
+    "single_nq_dev_5221": {
+        "option": "C",
+        "prediction": "November 2, 2018",
+        "stepNum": 5
+    },
+    "single_nq_dev_5248": {
+        "option": "C",
+        "prediction": "Nolastname",
+        "stepNum": 10
+    },
+    "single_nq_dev_5266": {
+        "option": "C",
+        "prediction": "Mumbai, Maharashtra, India",
+        "stepNum": 4
+    },
+    "single_nq_dev_5280": {
+        "option": "B",
+        "prediction": "British monarch",
+        "stepNum": 1
+    },
+    "single_nq_dev_5282": {
+        "option": "C",
+        "prediction": "Great Pyramid of Giza",
+        "stepNum": 4
+    },
+    "single_nq_dev_5286": {
+        "option": "C",
+        "prediction": "Miklo",
+        "stepNum": 3
+    },
+    "single_nq_dev_5293": {
+        "option": "B",
+        "prediction": "Yuvraj Singh",
+        "stepNum": 1
+    },
+    "single_nq_dev_5312": {
+        "option": "B",
+        "prediction": "Taylor Swift",
+        "stepNum": 1
+    },
+    "single_nq_dev_5320": {
+        "option": "B",
+        "prediction": "Pilot Corporation",
+        "stepNum": 1
+    },
+    "single_nq_dev_5326": {
+        "option": "C",
+        "prediction": "zygote",
+        "stepNum": 2
+    },
+    "single_nq_dev_5331": {
+        "option": "C",
+        "prediction": "2017",
+        "stepNum": 6
+    },
+    "single_nq_dev_5345": {
+        "option": "C",
+        "prediction": "December 1941",
+        "stepNum": 5
+    },
+    "single_nq_dev_5348": {
+        "option": "C",
+        "prediction": "Article 16(3)",
+        "stepNum": 3
+    },
+    "single_nq_dev_5352": {
+        "option": "C",
+        "prediction": "1960",
+        "stepNum": 3
+    },
+    "single_nq_dev_536": {
+        "option": "C",
+        "prediction": "Scarlett Johansson",
+        "stepNum": 5
+    },
+    "single_nq_dev_5368": {
+        "option": "B",
+        "prediction": "Kris Allen",
+        "stepNum": 1
+    },
+    "single_nq_dev_5415": {
+        "option": "C",
+        "prediction": "Colts",
+        "stepNum": 3
+    },
+    "single_nq_dev_5417": {
+        "option": "C",
+        "prediction": "August 28, 2018",
+        "stepNum": 10
+    },
+    "single_nq_dev_5473": {
+        "option": "C",
+        "prediction": "Siddaramaiah",
+        "stepNum": 3
+    },
+    "single_nq_dev_5479": {
+        "option": "C",
+        "prediction": "eight",
+        "stepNum": 10
+    },
+    "single_nq_dev_5482": {
+        "option": "C",
+        "prediction": "Polar Bear Provincial Park",
+        "stepNum": 4
+    },
+    "single_nq_dev_5487": {
+        "option": "C",
+        "prediction": "air, water, and food",
+        "stepNum": 4
+    },
+    "single_nq_dev_55": {
+        "option": "C",
+        "prediction": "Galatians",
+        "stepNum": 2
+    },
+    "single_nq_dev_5501": {
+        "option": "C",
+        "prediction": "Texas",
+        "stepNum": 2
+    },
+    "single_nq_dev_5520": {
+        "option": "C",
+        "prediction": "September 27, 2016",
+        "stepNum": 8
+    },
+    "single_nq_dev_5534": {
+        "option": "C",
+        "prediction": "U2",
+        "stepNum": 10
+    },
+    "single_nq_dev_5540": {
+        "option": "C",
+        "prediction": "Jimmy McHugh",
+        "stepNum": 10
+    },
+    "single_nq_dev_555": {
+        "option": "B",
+        "prediction": "Black Knight Sports & Entertainment",
+        "stepNum": 1
+    },
+    "single_nq_dev_5605": {
+        "option": "C",
+        "prediction": "LeAnn Rimes",
+        "stepNum": 3
+    },
+    "single_nq_dev_5638": {
+        "option": "C",
+        "prediction": "Boardriders Inc.",
+        "stepNum": 5
+    },
+    "single_nq_dev_5648": {
+        "option": "C",
+        "prediction": "Charles Dickens",
+        "stepNum": 7
+    },
+    "single_nq_dev_5651": {
+        "option": "C",
+        "prediction": "facilities in the ABC News Washington bureau",
+        "stepNum": 3
+    },
+    "single_nq_dev_566": {
+        "option": "B",
+        "prediction": "Ted Simonett",
+        "stepNum": 1
+    },
+    "single_nq_dev_5689": {
+        "option": "C",
+        "prediction": "Pakistan are currently the highest-ranked team in the ICC Test Championship, having taken over at the top on 11 October 2016 when they won their Test series against New Zealand by a score of 3-0.",
+        "stepNum": 2
+    },
+    "single_nq_dev_5701": {
+        "option": "B",
+        "prediction": "Myanmar",
+        "stepNum": 1
+    },
+    "single_nq_dev_5729": {
+        "option": "C",
+        "prediction": "capital formation",
+        "stepNum": 3
+    },
+    "single_nq_dev_5763": {
+        "option": "C",
+        "prediction": "2008",
+        "stepNum": 9
+    },
+    "single_nq_dev_5779": {
+        "option": "C",
+        "prediction": "Snowball",
+        "stepNum": 10
+    },
+    "single_nq_dev_5797": {
+        "option": "C",
+        "prediction": "The negative charge of its phosphate backbone moves the DNA towards the positively charged anode during electrophoresis",
+        "stepNum": 2
+    },
+    "single_nq_dev_5798": {
+        "option": "C",
+        "prediction": "address bar",
+        "stepNum": 2
+    },
+    "single_nq_dev_580": {
+        "option": "C",
+        "prediction": "B.J. Thomas",
+        "stepNum": 4
+    },
+    "single_nq_dev_5800": {
+        "option": "C",
+        "prediction": "Sergeant William Jasper",
+        "stepNum": 4
+    },
+    "single_nq_dev_5808": {
+        "option": "C",
+        "prediction": "1930s",
+        "stepNum": 3
+    },
+    "single_nq_dev_5833": {
+        "option": "C",
+        "prediction": "April 18, 2000",
+        "stepNum": 3
+    },
+    "single_nq_dev_5836": {
+        "option": "B",
+        "prediction": "by 361 AD",
+        "stepNum": 1
+    },
+    "single_nq_dev_5846": {
+        "option": "C",
+        "prediction": "American singer James Brown",
+        "stepNum": 10
+    },
+    "single_nq_dev_5850": {
+        "option": "B",
+        "prediction": "1966",
+        "stepNum": 1
+    },
+    "single_nq_dev_5856": {
+        "option": "B",
+        "prediction": "Saint Joseph",
+        "stepNum": 1
+    },
+    "single_nq_dev_5861": {
+        "option": "C",
+        "prediction": "Raymond",
+        "stepNum": 3
+    },
+    "single_nq_dev_5871": {
+        "option": "C",
+        "prediction": "Federal Reserve",
+        "stepNum": 2
+    },
+    "single_nq_dev_5890": {
+        "option": "C",
+        "prediction": "Barbara Rosenblat",
+        "stepNum": 2
+    },
+    "single_nq_dev_5896": {
+        "option": "C",
+        "prediction": "The Plowman's Tale",
+        "stepNum": 10
+    },
+    "single_nq_dev_5902": {
+        "option": "C",
+        "prediction": "107 BC",
+        "stepNum": 4
+    },
+    "single_nq_dev_5904": {
+        "option": "B",
+        "prediction": "Sam Claflin",
+        "stepNum": 1
+    },
+    "single_nq_dev_5905": {
+        "option": "C",
+        "prediction": "Gale",
+        "stepNum": 3
+    },
+    "single_nq_dev_5906": {
+        "option": "C",
+        "prediction": "George Foyet",
+        "stepNum": 5
+    },
+    "single_nq_dev_5922": {
+        "option": "C",
+        "prediction": "a computer program",
+        "stepNum": 2
+    },
+    "single_nq_dev_5923": {
+        "option": "C",
+        "prediction": "Las Vegas Sands Corp.",
+        "stepNum": 10
+    },
+    "single_nq_dev_594": {
+        "option": "C",
+        "prediction": "piperacillin",
+        "stepNum": 2
+    },
+    "single_nq_dev_5950": {
+        "option": "C",
+        "prediction": "Daniella Monet",
+        "stepNum": 3
+    },
+    "single_nq_dev_5951": {
+        "option": "C",
+        "prediction": "Adrianne Palicki",
+        "stepNum": 3
+    },
+    "single_nq_dev_5964": {
+        "option": "C",
+        "prediction": "1994",
+        "stepNum": 3
+    },
+    "single_nq_dev_5967": {
+        "option": "C",
+        "prediction": "Andy Samberg",
+        "stepNum": 3
+    },
+    "single_nq_dev_5978": {
+        "option": "C",
+        "prediction": "androgens",
+        "stepNum": 3
+    },
+    "single_nq_dev_5998": {
+        "option": "C",
+        "prediction": "Treyarch",
+        "stepNum": 5
+    },
+    "single_nq_dev_5999": {
+        "option": "B",
+        "prediction": "November 7, 2017",
+        "stepNum": 1
+    },
+    "single_nq_dev_6007": {
+        "option": "C",
+        "prediction": "Lorraine Bracco",
+        "stepNum": 4
+    },
+    "single_nq_dev_601": {
+        "option": "C",
+        "prediction": "Fifty-one",
+        "stepNum": 3
+    },
+    "single_nq_dev_6020": {
+        "option": "C",
+        "prediction": "Mumbai",
+        "stepNum": 10
+    },
+    "single_nq_dev_6026": {
+        "option": "B",
+        "prediction": "2001",
+        "stepNum": 1
+    },
+    "single_nq_dev_6029": {
+        "option": "C",
+        "prediction": "Italian fascism in the 1920s, Japanese militarism and invasion of China in the 1930s, and especially the political takeover in 1933 of Germany by Adolf Hitler and his Nazi Party and its aggressive foreign policy",
+        "stepNum": 6
+    },
+    "single_nq_dev_604": {
+        "option": "C",
+        "prediction": "Holcombe Rucker",
+        "stepNum": 10
+    },
+    "single_nq_dev_6064": {
+        "option": "C",
+        "prediction": "P. P. Arnold",
+        "stepNum": 10
+    },
+    "single_nq_dev_6068": {
+        "option": "C",
+        "prediction": "The Football Association",
+        "stepNum": 10
+    },
+    "single_nq_dev_6070": {
+        "option": "C",
+        "prediction": "Croat forces loyal to the government of Croatia",
+        "stepNum": 10
+    },
+    "single_nq_dev_6078": {
+        "option": "C",
+        "prediction": "motorcycle club",
+        "stepNum": 3
+    },
+    "single_nq_dev_6134": {
+        "option": "C",
+        "prediction": "Jinkx Monsoon",
+        "stepNum": 4
+    },
+    "single_nq_dev_615": {
+        "option": "C",
+        "prediction": "203",
+        "stepNum": 4
+    },
+    "single_nq_dev_6175": {
+        "option": "C",
+        "prediction": "California beach",
+        "stepNum": 10
+    },
+    "single_nq_dev_6187": {
+        "option": "C",
+        "prediction": "late 55/early 56 or late 56/early 57",
+        "stepNum": 2
+    },
+    "single_nq_dev_620": {
+        "option": "C",
+        "prediction": "Germany",
+        "stepNum": 5
+    },
+    "single_nq_dev_6203": {
+        "option": "C",
+        "prediction": "Social Security number",
+        "stepNum": 2
+    },
+    "single_nq_dev_6213": {
+        "option": "C",
+        "prediction": "monsoonal",
+        "stepNum": 2
+    },
+    "single_nq_dev_6239": {
+        "option": "C",
+        "prediction": "Pink",
+        "stepNum": 10
+    },
+    "single_nq_dev_624": {
+        "option": "C",
+        "prediction": "1971",
+        "stepNum": 4
+    },
+    "single_nq_dev_6242": {
+        "option": "C",
+        "prediction": "Charles Darwin",
+        "stepNum": 5
+    },
+    "single_nq_dev_6249": {
+        "option": "B",
+        "prediction": "Dan Stevens",
+        "stepNum": 1
+    },
+    "single_nq_dev_6254": {
+        "option": "C",
+        "prediction": "1521",
+        "stepNum": 2
+    },
+    "single_nq_dev_6269": {
+        "option": "B",
+        "prediction": "4 May 2018",
+        "stepNum": 1
+    },
+    "single_nq_dev_6293": {
+        "option": "C",
+        "prediction": "Yogi Berra",
+        "stepNum": 5
+    },
+    "single_nq_dev_6319": {
+        "option": "C",
+        "prediction": "isolationist policy",
+        "stepNum": 3
+    },
+    "single_nq_dev_6331": {
+        "option": "B",
+        "prediction": "1986",
+        "stepNum": 1
+    },
+    "single_nq_dev_6350": {
+        "option": "C",
+        "prediction": "Fred Brown",
+        "stepNum": 10
+    },
+    "single_nq_dev_6352": {
+        "option": "C",
+        "prediction": "Christmas Eve",
+        "stepNum": 5
+    },
+    "single_nq_dev_6364": {
+        "option": "C",
+        "prediction": "circular",
+        "stepNum": 3
+    },
+    "single_nq_dev_6394": {
+        "option": "C",
+        "prediction": "Brook Benton",
+        "stepNum": 8
+    },
+    "single_nq_dev_6396": {
+        "option": "C",
+        "prediction": "President Calvin Coolidge",
+        "stepNum": 10
+    },
+    "single_nq_dev_6400": {
+        "option": "C",
+        "prediction": "Netflix is a video on demand service which has expanded its business internationally from 2010 onwards.",
+        "stepNum": 3
+    },
+    "single_nq_dev_6416": {
+        "option": "C",
+        "prediction": "Consumer Value Stores",
+        "stepNum": 7
+    },
+    "single_nq_dev_6423": {
+        "option": "C",
+        "prediction": "John Leguizamo",
+        "stepNum": 10
+    },
+    "single_nq_dev_6430": {
+        "option": "C",
+        "prediction": "1928",
+        "stepNum": 4
+    },
+    "single_nq_dev_6432": {
+        "option": "C",
+        "prediction": "Jodi Benson",
+        "stepNum": 10
+    },
+    "single_nq_dev_6436": {
+        "option": "C",
+        "prediction": "Coney Island",
+        "stepNum": 4
+    },
+    "single_nq_dev_6441": {
+        "option": "C",
+        "prediction": "Antoine Lavoisier",
+        "stepNum": 10
+    },
+    "single_nq_dev_6461": {
+        "option": "C",
+        "prediction": "John spent \u00a31,115 on Kenilworth Castle between 1210 and 1216, building the outer bailey wall in stone and improving the other defences, including creating Mortimer's and Lunn's Towers. He also significantly improved the castle's water defences",
+        "stepNum": 2
+    },
+    "single_nq_dev_6463": {
+        "option": "C",
+        "prediction": "2020",
+        "stepNum": 2
+    },
+    "single_nq_dev_6481": {
+        "option": "C",
+        "prediction": "Guinness",
+        "stepNum": 4
+    },
+    "single_nq_dev_6499": {
+        "option": "B",
+        "prediction": "Joseph G. McCoy",
+        "stepNum": 1
+    },
+    "single_nq_dev_6503": {
+        "option": "C",
+        "prediction": "May 18, 2018",
+        "stepNum": 4
+    },
+    "single_nq_dev_6509": {
+        "option": "C",
+        "prediction": "Prasad's IMAX",
+        "stepNum": 3
+    },
+    "single_nq_dev_6510": {
+        "option": "B",
+        "prediction": "1971",
+        "stepNum": 1
+    },
+    "single_nq_dev_666": {
+        "option": "C",
+        "prediction": "Jalacy \"Screamin' Jay\" Hawkins",
+        "stepNum": 5
+    },
+    "single_nq_dev_67": {
+        "option": "B",
+        "prediction": "Jamie Dornan",
+        "stepNum": 1
+    },
+    "single_nq_dev_69": {
+        "option": "B",
+        "prediction": "1941",
+        "stepNum": 1
+    },
+    "single_nq_dev_691": {
+        "option": "C",
+        "prediction": "2013",
+        "stepNum": 10
+    },
+    "single_nq_dev_692": {
+        "option": "C",
+        "prediction": "Benzino",
+        "stepNum": 5
+    },
+    "single_nq_dev_72": {
+        "option": "C",
+        "prediction": "rest cure",
+        "stepNum": 5
+    },
+    "single_nq_dev_731": {
+        "option": "C",
+        "prediction": "Nottingham",
+        "stepNum": 5
+    },
+    "single_nq_dev_752": {
+        "option": "C",
+        "prediction": "1972",
+        "stepNum": 3
+    },
+    "single_nq_dev_761": {
+        "option": "C",
+        "prediction": "President Lyndon B. Johnson",
+        "stepNum": 2
+    },
+    "single_nq_dev_780": {
+        "option": "B",
+        "prediction": "1707",
+        "stepNum": 1
+    },
+    "single_nq_dev_785": {
+        "option": "B",
+        "prediction": "Carey Mulligan",
+        "stepNum": 1
+    },
+    "single_nq_dev_79": {
+        "option": "B",
+        "prediction": "Harry Chapin",
+        "stepNum": 1
+    },
+    "single_nq_dev_791": {
+        "option": "B",
+        "prediction": "Gene Summers",
+        "stepNum": 1
+    },
+    "single_nq_dev_807": {
+        "option": "C",
+        "prediction": "exudates",
+        "stepNum": 2
+    },
+    "single_nq_dev_810": {
+        "option": "C",
+        "prediction": "By the late nineteenth century, technological advances and commercial pressure allowed construction to begin in earnest.",
+        "stepNum": 10
+    },
+    "single_nq_dev_816": {
+        "option": "C",
+        "prediction": "1978",
+        "stepNum": 2
+    },
+    "single_nq_dev_818": {
+        "option": "C",
+        "prediction": "8",
+        "stepNum": 10
+    },
+    "single_nq_dev_825": {
+        "option": "C",
+        "prediction": "Spanish",
+        "stepNum": 4
+    },
+    "single_nq_dev_839": {
+        "option": "C",
+        "prediction": "September 26, 2017",
+        "stepNum": 3
+    },
+    "single_nq_dev_857": {
+        "option": "C",
+        "prediction": "Cleveland Indians",
+        "stepNum": 4
+    },
+    "single_nq_dev_86": {
+        "option": "C",
+        "prediction": "December 15, 1791",
+        "stepNum": 3
+    },
+    "single_nq_dev_869": {
+        "option": "C",
+        "prediction": "linear",
+        "stepNum": 3
+    },
+    "single_nq_dev_875": {
+        "option": "C",
+        "prediction": "the Supremacy Clause",
+        "stepNum": 3
+    },
+    "single_nq_dev_881": {
+        "option": "B",
+        "prediction": "Titus Welliver",
+        "stepNum": 1
+    },
+    "single_nq_dev_9": {
+        "option": "C",
+        "prediction": "Hippolyta",
+        "stepNum": 3
+    },
+    "single_nq_dev_934": {
+        "option": "C",
+        "prediction": "Brian Thompson",
+        "stepNum": 4
+    },
+    "single_nq_dev_942": {
+        "option": "C",
+        "prediction": "Terry Kiser",
+        "stepNum": 10
+    },
+    "single_nq_dev_945": {
+        "option": "B",
+        "prediction": "Katy Perry",
+        "stepNum": 1
+    },
+    "single_nq_dev_948": {
+        "option": "C",
+        "prediction": "Socrates",
+        "stepNum": 2
+    },
+    "single_nq_dev_961": {
+        "option": "C",
+        "prediction": "Maddie Ziegler",
+        "stepNum": 3
+    },
+    "single_nq_dev_977": {
+        "option": "C",
+        "prediction": "John Adams",
+        "stepNum": 2
+    },
+    "single_nq_dev_998": {
+        "option": "C",
+        "prediction": "1989",
+        "stepNum": 2
+    }
+}

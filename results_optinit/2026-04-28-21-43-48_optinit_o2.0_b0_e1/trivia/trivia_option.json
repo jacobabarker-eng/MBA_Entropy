@@ -1,0 +1,2502 @@
+{
+    "single_trivia_dev_1002": {
+        "option": "C",
+        "prediction": "Australia and New Zealand",
+        "stepNum": 5
+    },
+    "single_trivia_dev_1007": {
+        "option": "C",
+        "prediction": "Nova Scotia",
+        "stepNum": 9
+    },
+    "single_trivia_dev_1012": {
+        "option": "B",
+        "prediction": "8 feet",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1035": {
+        "option": "B",
+        "prediction": "France and Italy",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1038": {
+        "option": "B",
+        "prediction": "Lal Bahadur Shastri",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1071": {
+        "option": "C",
+        "prediction": "a train",
+        "stepNum": 3
+    },
+    "single_trivia_dev_1089": {
+        "option": "C",
+        "prediction": "Feeble",
+        "stepNum": 3
+    },
+    "single_trivia_dev_1103": {
+        "option": "B",
+        "prediction": "Minnesota",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1109": {
+        "option": "C",
+        "prediction": "Argentina",
+        "stepNum": 3
+    },
+    "single_trivia_dev_111": {
+        "option": "B",
+        "prediction": "Beatrix of the Netherlands",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1132": {
+        "option": "C",
+        "prediction": "Lao kip",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1160": {
+        "option": "B",
+        "prediction": "fish",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1188": {
+        "option": "C",
+        "prediction": "Peeves",
+        "stepNum": 3
+    },
+    "single_trivia_dev_1202": {
+        "option": "C",
+        "prediction": "Manchester United F.C.",
+        "stepNum": 7
+    },
+    "single_trivia_dev_1208": {
+        "option": "C",
+        "prediction": "Amir Khan",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1229": {
+        "option": "C",
+        "prediction": "Batgirl",
+        "stepNum": 7
+    },
+    "single_trivia_dev_1238": {
+        "option": "C",
+        "prediction": "66",
+        "stepNum": 3
+    },
+    "single_trivia_dev_1247": {
+        "option": "C",
+        "prediction": "Farewell Song",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1253": {
+        "option": "B",
+        "prediction": "gold coin, gold bullion, and gold certificates",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1329": {
+        "option": "C",
+        "prediction": "Brown",
+        "stepNum": 3
+    },
+    "single_trivia_dev_135": {
+        "option": "C",
+        "prediction": "aboard Air Force One at Love Field, in Dallas, Texas",
+        "stepNum": 4
+    },
+    "single_trivia_dev_1378": {
+        "option": "B",
+        "prediction": "the curse of the drinking class",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1381": {
+        "option": "B",
+        "prediction": "Carmen Miranda",
+        "stepNum": 1
+    },
+    "single_trivia_dev_139": {
+        "option": "C",
+        "prediction": "township",
+        "stepNum": 2
+    },
+    "single_trivia_dev_1392": {
+        "option": "C",
+        "prediction": "Sir Robert Walpole",
+        "stepNum": 5
+    },
+    "single_trivia_dev_1436": {
+        "option": "C",
+        "prediction": "Elizabeth Dawn",
+        "stepNum": 4
+    },
+    "single_trivia_dev_144": {
+        "option": "C",
+        "prediction": "Battle Creek Toasted Corn Flake Company",
+        "stepNum": 4
+    },
+    "single_trivia_dev_1442": {
+        "option": "B",
+        "prediction": "limestone",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1458": {
+        "option": "B",
+        "prediction": "ions",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1481": {
+        "option": "C",
+        "prediction": "County Donegal",
+        "stepNum": 5
+    },
+    "single_trivia_dev_1500": {
+        "option": "C",
+        "prediction": "Jupiter",
+        "stepNum": 4
+    },
+    "single_trivia_dev_1518": {
+        "option": "C",
+        "prediction": "Swiss",
+        "stepNum": 6
+    },
+    "single_trivia_dev_1553": {
+        "option": "C",
+        "prediction": "Griswold",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1557": {
+        "option": "B",
+        "prediction": "biscuit",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1567": {
+        "option": "B",
+        "prediction": "yakisoba",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1575": {
+        "option": "B",
+        "prediction": "Manchester City F.C.",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1579": {
+        "option": "C",
+        "prediction": "New Hampshire",
+        "stepNum": 3
+    },
+    "single_trivia_dev_159": {
+        "option": "B",
+        "prediction": "Texas",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1612": {
+        "option": "C",
+        "prediction": "Nick",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1618": {
+        "option": "A",
+        "prediction": "Wise Rabbit",
+        "stepNum": 0
+    },
+    "single_trivia_dev_1631": {
+        "option": "B",
+        "prediction": "Northumberland",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1635": {
+        "option": "B",
+        "prediction": "the Supreme Being",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1644": {
+        "option": "B",
+        "prediction": "Purbi Joshi",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1649": {
+        "option": "C",
+        "prediction": "The Waterboy",
+        "stepNum": 5
+    },
+    "single_trivia_dev_1655": {
+        "option": "C",
+        "prediction": "The Inbetweeners",
+        "stepNum": 10
+    },
+    "single_trivia_dev_167": {
+        "option": "C",
+        "prediction": "Johnny Depp",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1677": {
+        "option": "C",
+        "prediction": "Archduke Franz Ferdinand of Austria",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1713": {
+        "option": "B",
+        "prediction": "Hot toddy",
+        "stepNum": 1
+    },
+    "single_trivia_dev_173": {
+        "option": "C",
+        "prediction": "Sherlock Holmes",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1735": {
+        "option": "B",
+        "prediction": "General John J. Pershing",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1746": {
+        "option": "C",
+        "prediction": "apricot",
+        "stepNum": 4
+    },
+    "single_trivia_dev_1759": {
+        "option": "B",
+        "prediction": "Henry VI",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1780": {
+        "option": "C",
+        "prediction": "Edward III",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1818": {
+        "option": "C",
+        "prediction": "eagle",
+        "stepNum": 4
+    },
+    "single_trivia_dev_1866": {
+        "option": "C",
+        "prediction": "Paperback Writer",
+        "stepNum": 2
+    },
+    "single_trivia_dev_1880": {
+        "option": "C",
+        "prediction": "saxophone",
+        "stepNum": 10
+    },
+    "single_trivia_dev_1886": {
+        "option": "A",
+        "prediction": "Galapagos Islands",
+        "stepNum": 0
+    },
+    "single_trivia_dev_1893": {
+        "option": "C",
+        "prediction": "August 15, 1945",
+        "stepNum": 4
+    },
+    "single_trivia_dev_19": {
+        "option": "B",
+        "prediction": "California",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1919": {
+        "option": "C",
+        "prediction": "Mark Cavendish",
+        "stepNum": 10
+    },
+    "single_trivia_dev_194": {
+        "option": "C",
+        "prediction": "South Africa",
+        "stepNum": 5
+    },
+    "single_trivia_dev_1950": {
+        "option": "C",
+        "prediction": "Gary Barlow",
+        "stepNum": 3
+    },
+    "single_trivia_dev_197": {
+        "option": "B",
+        "prediction": "Sharpeville",
+        "stepNum": 1
+    },
+    "single_trivia_dev_1992": {
+        "option": "C",
+        "prediction": "Southampton",
+        "stepNum": 4
+    },
+    "single_trivia_dev_1996": {
+        "option": "C",
+        "prediction": "Coal Miner's Daughter",
+        "stepNum": 5
+    },
+    "single_trivia_dev_2028": {
+        "option": "C",
+        "prediction": "2",
+        "stepNum": 10
+    },
+    "single_trivia_dev_2038": {
+        "option": "C",
+        "prediction": "Europe",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2043": {
+        "option": "C",
+        "prediction": "John Gosden",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2051": {
+        "option": "B",
+        "prediction": "Beef stroganoff",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2059": {
+        "option": "C",
+        "prediction": "Answer Lively",
+        "stepNum": 4
+    },
+    "single_trivia_dev_2075": {
+        "option": "B",
+        "prediction": "Moscow",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2094": {
+        "option": "C",
+        "prediction": "Paul Emsley",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2114": {
+        "option": "C",
+        "prediction": "Harry Palmer",
+        "stepNum": 4
+    },
+    "single_trivia_dev_2116": {
+        "option": "C",
+        "prediction": "Edward",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2125": {
+        "option": "C",
+        "prediction": "Electric Light Orchestra",
+        "stepNum": 5
+    },
+    "single_trivia_dev_2139": {
+        "option": "B",
+        "prediction": "Trajan",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2153": {
+        "option": "C",
+        "prediction": "Ben Macdui",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2175": {
+        "option": "B",
+        "prediction": "Ivor Novello",
+        "stepNum": 1
+    },
+    "single_trivia_dev_219": {
+        "option": "C",
+        "prediction": "materials at very low temperatures",
+        "stepNum": 4
+    },
+    "single_trivia_dev_2194": {
+        "option": "C",
+        "prediction": "Bernard Cribbins",
+        "stepNum": 6
+    },
+    "single_trivia_dev_2222": {
+        "option": "C",
+        "prediction": "ten",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2225": {
+        "option": "C",
+        "prediction": "England",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2253": {
+        "option": "B",
+        "prediction": "30,000",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2272": {
+        "option": "C",
+        "prediction": "Firmware",
+        "stepNum": 4
+    },
+    "single_trivia_dev_229": {
+        "option": "C",
+        "prediction": "water",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2301": {
+        "option": "C",
+        "prediction": "Amy Williams",
+        "stepNum": 10
+    },
+    "single_trivia_dev_2306": {
+        "option": "C",
+        "prediction": "Union of European Football Associations",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2329": {
+        "option": "B",
+        "prediction": "sodium alginate",
+        "stepNum": 1
+    },
+    "single_trivia_dev_233": {
+        "option": "C",
+        "prediction": "lithosphere",
+        "stepNum": 6
+    },
+    "single_trivia_dev_2362": {
+        "option": "C",
+        "prediction": "Bayer",
+        "stepNum": 5
+    },
+    "single_trivia_dev_24": {
+        "option": "B",
+        "prediction": "Royal Canadian Air Force",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2409": {
+        "option": "C",
+        "prediction": "the theoretical study of law",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2410": {
+        "option": "C",
+        "prediction": "human traits, emotions, or intentions",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2442": {
+        "option": "C",
+        "prediction": "Peter Pan zone",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2498": {
+        "option": "B",
+        "prediction": "We Have an Emergency",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2513": {
+        "option": "C",
+        "prediction": "Prince Louis of Cambridge",
+        "stepNum": 10
+    },
+    "single_trivia_dev_2566": {
+        "option": "C",
+        "prediction": "refined",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2572": {
+        "option": "C",
+        "prediction": "1000",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2575": {
+        "option": "C",
+        "prediction": "sulfur",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2581": {
+        "option": "B",
+        "prediction": "Lion's tooth",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2583": {
+        "option": "C",
+        "prediction": "waterproof fabric",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2598": {
+        "option": "C",
+        "prediction": "gumbo",
+        "stepNum": 5
+    },
+    "single_trivia_dev_2609": {
+        "option": "C",
+        "prediction": "doing",
+        "stepNum": 2
+    },
+    "single_trivia_dev_2613": {
+        "option": "C",
+        "prediction": "zinc",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2616": {
+        "option": "B",
+        "prediction": "ballet",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2617": {
+        "option": "C",
+        "prediction": "religious ceremonies",
+        "stepNum": 10
+    },
+    "single_trivia_dev_2619": {
+        "option": "C",
+        "prediction": "Rolling Stone",
+        "stepNum": 4
+    },
+    "single_trivia_dev_2654": {
+        "option": "B",
+        "prediction": "Microsoft",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2658": {
+        "option": "C",
+        "prediction": "Meg Whitman",
+        "stepNum": 10
+    },
+    "single_trivia_dev_2661": {
+        "option": "C",
+        "prediction": "polonium",
+        "stepNum": 4
+    },
+    "single_trivia_dev_2664": {
+        "option": "C",
+        "prediction": "Volkswagen",
+        "stepNum": 4
+    },
+    "single_trivia_dev_2665": {
+        "option": "B",
+        "prediction": "Star Trek",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2675": {
+        "option": "C",
+        "prediction": "France",
+        "stepNum": 4
+    },
+    "single_trivia_dev_2685": {
+        "option": "C",
+        "prediction": "LinkedIn",
+        "stepNum": 10
+    },
+    "single_trivia_dev_2698": {
+        "option": "B",
+        "prediction": "ore",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2702": {
+        "option": "B",
+        "prediction": "prestige",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2704": {
+        "option": "A",
+        "prediction": "screwdrivers",
+        "stepNum": 0
+    },
+    "single_trivia_dev_2708": {
+        "option": "C",
+        "prediction": "a cloud",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2771": {
+        "option": "B",
+        "prediction": "Italy",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2773": {
+        "option": "B",
+        "prediction": "Leeds",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2799": {
+        "option": "C",
+        "prediction": "Adolf Hitler",
+        "stepNum": 6
+    },
+    "single_trivia_dev_2805": {
+        "option": "C",
+        "prediction": "Leonard Cohen",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2820": {
+        "option": "C",
+        "prediction": "Tigris and Euphrates",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2829": {
+        "option": "C",
+        "prediction": "Wendy Duggan",
+        "stepNum": 6
+    },
+    "single_trivia_dev_2839": {
+        "option": "B",
+        "prediction": "Charles Blondin",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2849": {
+        "option": "B",
+        "prediction": "Norwegian",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2854": {
+        "option": "B",
+        "prediction": "Ernest Hemingway",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2856": {
+        "option": "C",
+        "prediction": "a Polish folk dance",
+        "stepNum": 6
+    },
+    "single_trivia_dev_2857": {
+        "option": "B",
+        "prediction": "familiar faces",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2871": {
+        "option": "B",
+        "prediction": "Gannex",
+        "stepNum": 1
+    },
+    "single_trivia_dev_2888": {
+        "option": "C",
+        "prediction": "Pakistan",
+        "stepNum": 5
+    },
+    "single_trivia_dev_2912": {
+        "option": "C",
+        "prediction": "Neva River",
+        "stepNum": 5
+    },
+    "single_trivia_dev_2927": {
+        "option": "C",
+        "prediction": "arthropods",
+        "stepNum": 3
+    },
+    "single_trivia_dev_2987": {
+        "option": "B",
+        "prediction": "she is killed",
+        "stepNum": 1
+    },
+    "single_trivia_dev_304": {
+        "option": "B",
+        "prediction": "1987",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3058": {
+        "option": "B",
+        "prediction": "there are six all-white stars, while New Zealand's four stars have red centres",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3061": {
+        "option": "B",
+        "prediction": "IMI International Management Institute Switzerland",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3083": {
+        "option": "B",
+        "prediction": "Auckland Harbour",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3086": {
+        "option": "C",
+        "prediction": "Maxim Gorky",
+        "stepNum": 3
+    },
+    "single_trivia_dev_3094": {
+        "option": "C",
+        "prediction": "Olympic Stadium",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3122": {
+        "option": "C",
+        "prediction": "gave birth to octuplets",
+        "stepNum": 5
+    },
+    "single_trivia_dev_3126": {
+        "option": "C",
+        "prediction": "Virgin Islands",
+        "stepNum": 3
+    },
+    "single_trivia_dev_3151": {
+        "option": "B",
+        "prediction": "Washington, D.C.",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3201": {
+        "option": "A",
+        "prediction": "St John",
+        "stepNum": 0
+    },
+    "single_trivia_dev_3217": {
+        "option": "C",
+        "prediction": "Eritrea",
+        "stepNum": 4
+    },
+    "single_trivia_dev_3219": {
+        "option": "B",
+        "prediction": "crocodile",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3225": {
+        "option": "C",
+        "prediction": "cribbage",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3233": {
+        "option": "C",
+        "prediction": "openness",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3274": {
+        "option": "C",
+        "prediction": "Astronomical nutation",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3301": {
+        "option": "A",
+        "prediction": "Brian Jonestown Massacre",
+        "stepNum": 0
+    },
+    "single_trivia_dev_3305": {
+        "option": "B",
+        "prediction": "Jacques Cartier",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3328": {
+        "option": "C",
+        "prediction": "garment",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3336": {
+        "option": "C",
+        "prediction": "Lake Michigan",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3345": {
+        "option": "B",
+        "prediction": "Faisal I",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3353": {
+        "option": "C",
+        "prediction": "Nineteen Eighty-Four",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3379": {
+        "option": "C",
+        "prediction": "horizontal bar",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3409": {
+        "option": "C",
+        "prediction": "Argentina",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3432": {
+        "option": "C",
+        "prediction": "131",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3437": {
+        "option": "C",
+        "prediction": "Saint David",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3477": {
+        "option": "C",
+        "prediction": "felony",
+        "stepNum": 4
+    },
+    "single_trivia_dev_3479": {
+        "option": "C",
+        "prediction": "World War II",
+        "stepNum": 5
+    },
+    "single_trivia_dev_3486": {
+        "option": "C",
+        "prediction": "Neptune",
+        "stepNum": 5
+    },
+    "single_trivia_dev_3488": {
+        "option": "C",
+        "prediction": "record-breaking rains",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3492": {
+        "option": "C",
+        "prediction": "Venice",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3500": {
+        "option": "C",
+        "prediction": "in the western Mediterranean Sea, near the eastern coast of the Iberian Peninsula",
+        "stepNum": 4
+    },
+    "single_trivia_dev_3503": {
+        "option": "B",
+        "prediction": "gymnastics",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3505": {
+        "option": "B",
+        "prediction": "octane rating",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3514": {
+        "option": "A",
+        "prediction": "Yves Saint Laurent",
+        "stepNum": 0
+    },
+    "single_trivia_dev_3525": {
+        "option": "C",
+        "prediction": "Curse of Tippecanoe",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3568": {
+        "option": "C",
+        "prediction": "Puget Sound",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3571": {
+        "option": "C",
+        "prediction": "Tube riding",
+        "stepNum": 5
+    },
+    "single_trivia_dev_3608": {
+        "option": "C",
+        "prediction": "Asia",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3609": {
+        "option": "C",
+        "prediction": "horses",
+        "stepNum": 3
+    },
+    "single_trivia_dev_3620": {
+        "option": "C",
+        "prediction": "Ireland",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3622": {
+        "option": "B",
+        "prediction": "assassination of President John F. Kennedy",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3635": {
+        "option": "A",
+        "prediction": "Jewish",
+        "stepNum": 0
+    },
+    "single_trivia_dev_3669": {
+        "option": "B",
+        "prediction": "Johann Strauss II",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3672": {
+        "option": "C",
+        "prediction": "Athens, Greece",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3686": {
+        "option": "C",
+        "prediction": "Mensa International",
+        "stepNum": 7
+    },
+    "single_trivia_dev_3709": {
+        "option": "A",
+        "prediction": "stars",
+        "stepNum": 0
+    },
+    "single_trivia_dev_371": {
+        "option": "C",
+        "prediction": "United Artists",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3753": {
+        "option": "B",
+        "prediction": "540",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3810": {
+        "option": "B",
+        "prediction": "a creature of extraordinary beauty",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3811": {
+        "option": "C",
+        "prediction": "Dim sim",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3828": {
+        "option": "B",
+        "prediction": "hums",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3842": {
+        "option": "A",
+        "prediction": "David Bowie",
+        "stepNum": 0
+    },
+    "single_trivia_dev_3850": {
+        "option": "B",
+        "prediction": "William Shakespeare",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3871": {
+        "option": "C",
+        "prediction": "The Puppet Show",
+        "stepNum": 4
+    },
+    "single_trivia_dev_3875": {
+        "option": "C",
+        "prediction": "spirit level",
+        "stepNum": 4
+    },
+    "single_trivia_dev_3893": {
+        "option": "C",
+        "prediction": "Herodian Hall",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3894": {
+        "option": "C",
+        "prediction": "Anders Dahl",
+        "stepNum": 10
+    },
+    "single_trivia_dev_3908": {
+        "option": "C",
+        "prediction": "Katy Perry",
+        "stepNum": 5
+    },
+    "single_trivia_dev_391": {
+        "option": "B",
+        "prediction": "Bayern Munich",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3918": {
+        "option": "B",
+        "prediction": "Bedford Falls",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3922": {
+        "option": "B",
+        "prediction": "Urtica dioica",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3943": {
+        "option": "B",
+        "prediction": "Russia, Georgia, Azerbaijan, and Armenia",
+        "stepNum": 1
+    },
+    "single_trivia_dev_3948": {
+        "option": "C",
+        "prediction": "Jules",
+        "stepNum": 3
+    },
+    "single_trivia_dev_3953": {
+        "option": "C",
+        "prediction": "Wilkie Collins",
+        "stepNum": 10
+    },
+    "single_trivia_dev_396": {
+        "option": "C",
+        "prediction": "Hale and Pace",
+        "stepNum": 6
+    },
+    "single_trivia_dev_3967": {
+        "option": "A",
+        "prediction": "Denmark",
+        "stepNum": 0
+    },
+    "single_trivia_dev_3971": {
+        "option": "C",
+        "prediction": "Japan",
+        "stepNum": 2
+    },
+    "single_trivia_dev_3985": {
+        "option": "C",
+        "prediction": "The Legend of Sleepy Hollow",
+        "stepNum": 2
+    },
+    "single_trivia_dev_4000": {
+        "option": "B",
+        "prediction": "Anthony Buckeridge",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4025": {
+        "option": "B",
+        "prediction": "Nicaragua",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4072": {
+        "option": "B",
+        "prediction": "University of Gastronomic Sciences",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4076": {
+        "option": "B",
+        "prediction": "racquet",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4085": {
+        "option": "C",
+        "prediction": "Flappers",
+        "stepNum": 10
+    },
+    "single_trivia_dev_4089": {
+        "option": "C",
+        "prediction": "University of Oxford",
+        "stepNum": 5
+    },
+    "single_trivia_dev_4095": {
+        "option": "C",
+        "prediction": "World's Fair",
+        "stepNum": 9
+    },
+    "single_trivia_dev_4208": {
+        "option": "B",
+        "prediction": "Denmark",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4212": {
+        "option": "B",
+        "prediction": "The Shawshank Redemption",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4231": {
+        "option": "B",
+        "prediction": "36",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4269": {
+        "option": "B",
+        "prediction": "Canopus",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4282": {
+        "option": "C",
+        "prediction": "kneecap",
+        "stepNum": 3
+    },
+    "single_trivia_dev_4292": {
+        "option": "C",
+        "prediction": "Robert De Niro",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4332": {
+        "option": "B",
+        "prediction": "Malibu",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4386": {
+        "option": "C",
+        "prediction": "Charlie Chaplin",
+        "stepNum": 10
+    },
+    "single_trivia_dev_4409": {
+        "option": "C",
+        "prediction": "Thin Mints",
+        "stepNum": 10
+    },
+    "single_trivia_dev_4419": {
+        "option": "C",
+        "prediction": "Phoenix",
+        "stepNum": 5
+    },
+    "single_trivia_dev_4425": {
+        "option": "C",
+        "prediction": "Spanish moss",
+        "stepNum": 3
+    },
+    "single_trivia_dev_4453": {
+        "option": "C",
+        "prediction": "Gone with the Wind",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4465": {
+        "option": "C",
+        "prediction": "Metropolitan Borough of Rochdale",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4479": {
+        "option": "C",
+        "prediction": "Holmfirth",
+        "stepNum": 3
+    },
+    "single_trivia_dev_448": {
+        "option": "C",
+        "prediction": "rugby union football",
+        "stepNum": 10
+    },
+    "single_trivia_dev_451": {
+        "option": "C",
+        "prediction": "Hawaii",
+        "stepNum": 10
+    },
+    "single_trivia_dev_4519": {
+        "option": "C",
+        "prediction": "Top Gun",
+        "stepNum": 3
+    },
+    "single_trivia_dev_4533": {
+        "option": "B",
+        "prediction": "greyhound",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4549": {
+        "option": "B",
+        "prediction": "Henry V",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4550": {
+        "option": "C",
+        "prediction": "Rigoletto",
+        "stepNum": 10
+    },
+    "single_trivia_dev_4553": {
+        "option": "C",
+        "prediction": "King Harold Godwinson",
+        "stepNum": 10
+    },
+    "single_trivia_dev_4576": {
+        "option": "C",
+        "prediction": "60",
+        "stepNum": 3
+    },
+    "single_trivia_dev_4578": {
+        "option": "B",
+        "prediction": "Alan Partridge",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4599": {
+        "option": "C",
+        "prediction": "meat",
+        "stepNum": 3
+    },
+    "single_trivia_dev_462": {
+        "option": "B",
+        "prediction": "four",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4624": {
+        "option": "C",
+        "prediction": "Porsche",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4637": {
+        "option": "C",
+        "prediction": "Isle of Sheppey",
+        "stepNum": 7
+    },
+    "single_trivia_dev_4645": {
+        "option": "C",
+        "prediction": "capacitance",
+        "stepNum": 3
+    },
+    "single_trivia_dev_4665": {
+        "option": "B",
+        "prediction": "choux pastry",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4668": {
+        "option": "B",
+        "prediction": "30",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4680": {
+        "option": "B",
+        "prediction": "Tsalagi",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4697": {
+        "option": "C",
+        "prediction": "Lokma",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4722": {
+        "option": "C",
+        "prediction": "Oklahoma",
+        "stepNum": 3
+    },
+    "single_trivia_dev_4731": {
+        "option": "C",
+        "prediction": "Neva River",
+        "stepNum": 10
+    },
+    "single_trivia_dev_4736": {
+        "option": "B",
+        "prediction": "Netherlands",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4748": {
+        "option": "B",
+        "prediction": "General Nikolai Nikolayevich Zhukov",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4791": {
+        "option": "C",
+        "prediction": "Western Front",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4793": {
+        "option": "B",
+        "prediction": "London",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4797": {
+        "option": "B",
+        "prediction": "George Leybourne",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4804": {
+        "option": "C",
+        "prediction": "Henry IV",
+        "stepNum": 6
+    },
+    "single_trivia_dev_4821": {
+        "option": "B",
+        "prediction": "the local bridge over the River Wakefield",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4824": {
+        "option": "C",
+        "prediction": "roundback",
+        "stepNum": 2
+    },
+    "single_trivia_dev_4827": {
+        "option": "C",
+        "prediction": "Chile",
+        "stepNum": 7
+    },
+    "single_trivia_dev_4841": {
+        "option": "C",
+        "prediction": "Henrietta Maria",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4872": {
+        "option": "C",
+        "prediction": "Birmingham",
+        "stepNum": 3
+    },
+    "single_trivia_dev_491": {
+        "option": "C",
+        "prediction": "Italy",
+        "stepNum": 4
+    },
+    "single_trivia_dev_4910": {
+        "option": "C",
+        "prediction": "Joe Meek",
+        "stepNum": 7
+    },
+    "single_trivia_dev_4950": {
+        "option": "C",
+        "prediction": "Bachman Turner Overdrive",
+        "stepNum": 3
+    },
+    "single_trivia_dev_4963": {
+        "option": "B",
+        "prediction": "Twelfth Night",
+        "stepNum": 1
+    },
+    "single_trivia_dev_4993": {
+        "option": "B",
+        "prediction": "Paul C\u00e9zanne",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5052": {
+        "option": "C",
+        "prediction": "F. Scott Fitzgerald",
+        "stepNum": 3
+    },
+    "single_trivia_dev_5053": {
+        "option": "B",
+        "prediction": "sales",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5102": {
+        "option": "C",
+        "prediction": "Juneau",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5113": {
+        "option": "B",
+        "prediction": "Richard II",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5129": {
+        "option": "B",
+        "prediction": "Inns of Court",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5138": {
+        "option": "C",
+        "prediction": "John",
+        "stepNum": 3
+    },
+    "single_trivia_dev_5140": {
+        "option": "B",
+        "prediction": "Justin Leonard",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5195": {
+        "option": "C",
+        "prediction": "Yardbirds",
+        "stepNum": 5
+    },
+    "single_trivia_dev_5216": {
+        "option": "C",
+        "prediction": "Gilbert",
+        "stepNum": 2
+    },
+    "single_trivia_dev_5248": {
+        "option": "C",
+        "prediction": "Deepwater Horizon",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5265": {
+        "option": "C",
+        "prediction": "1460s",
+        "stepNum": 3
+    },
+    "single_trivia_dev_5266": {
+        "option": "C",
+        "prediction": "The Equals",
+        "stepNum": 6
+    },
+    "single_trivia_dev_5267": {
+        "option": "C",
+        "prediction": "ruthenium",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5277": {
+        "option": "C",
+        "prediction": "Miriam",
+        "stepNum": 4
+    },
+    "single_trivia_dev_5281": {
+        "option": "B",
+        "prediction": "the traditional costume of the court jester, fool, or the harlequin character in \"commedia dell'arte\"",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5291": {
+        "option": "B",
+        "prediction": "Roy Lichtenstein",
+        "stepNum": 1
+    },
+    "single_trivia_dev_530": {
+        "option": "C",
+        "prediction": "Stone of Scone",
+        "stepNum": 4
+    },
+    "single_trivia_dev_5307": {
+        "option": "C",
+        "prediction": "Muscicapidae",
+        "stepNum": 7
+    },
+    "single_trivia_dev_5339": {
+        "option": "C",
+        "prediction": "Beaumaris, Anglesey",
+        "stepNum": 3
+    },
+    "single_trivia_dev_5371": {
+        "option": "C",
+        "prediction": "The Man Who Knew Too Much",
+        "stepNum": 3
+    },
+    "single_trivia_dev_5389": {
+        "option": "C",
+        "prediction": "American crow",
+        "stepNum": 7
+    },
+    "single_trivia_dev_539": {
+        "option": "C",
+        "prediction": "The Fat Duck",
+        "stepNum": 7
+    },
+    "single_trivia_dev_5399": {
+        "option": "C",
+        "prediction": "County Donegal",
+        "stepNum": 5
+    },
+    "single_trivia_dev_5426": {
+        "option": "C",
+        "prediction": "White-tailed eagle",
+        "stepNum": 4
+    },
+    "single_trivia_dev_5441": {
+        "option": "B",
+        "prediction": "Reginald Maudling",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5451": {
+        "option": "C",
+        "prediction": "Sixteen Vestal Virgins",
+        "stepNum": 2
+    },
+    "single_trivia_dev_5462": {
+        "option": "C",
+        "prediction": "Foreign Secretary",
+        "stepNum": 2
+    },
+    "single_trivia_dev_5472": {
+        "option": "C",
+        "prediction": "10 years",
+        "stepNum": 2
+    },
+    "single_trivia_dev_549": {
+        "option": "C",
+        "prediction": "Au",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5547": {
+        "option": "C",
+        "prediction": "Isabella",
+        "stepNum": 3
+    },
+    "single_trivia_dev_555": {
+        "option": "C",
+        "prediction": "343 meters per second",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5560": {
+        "option": "B",
+        "prediction": "Elizabeth Tower",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5569": {
+        "option": "C",
+        "prediction": "Frankfort",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5612": {
+        "option": "C",
+        "prediction": "Vic Oliver",
+        "stepNum": 6
+    },
+    "single_trivia_dev_5624": {
+        "option": "C",
+        "prediction": "Peter Mayle",
+        "stepNum": 4
+    },
+    "single_trivia_dev_5627": {
+        "option": "B",
+        "prediction": "Los Angeles",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5631": {
+        "option": "C",
+        "prediction": "Les Mis\u00e9rables",
+        "stepNum": 4
+    },
+    "single_trivia_dev_5634": {
+        "option": "C",
+        "prediction": "Bluebell",
+        "stepNum": 4
+    },
+    "single_trivia_dev_5654": {
+        "option": "C",
+        "prediction": "Tanzania",
+        "stepNum": 4
+    },
+    "single_trivia_dev_5656": {
+        "option": "C",
+        "prediction": "Tears for Fears",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5695": {
+        "option": "C",
+        "prediction": "Grendel",
+        "stepNum": 3
+    },
+    "single_trivia_dev_5752": {
+        "option": "B",
+        "prediction": "Matthias",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5766": {
+        "option": "C",
+        "prediction": "Iain Duncan Smith",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5768": {
+        "option": "B",
+        "prediction": "Thomas Wright",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5788": {
+        "option": "C",
+        "prediction": "Hougoumont",
+        "stepNum": 3
+    },
+    "single_trivia_dev_5790": {
+        "option": "B",
+        "prediction": "Ralph Vaughan Williams",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5816": {
+        "option": "B",
+        "prediction": "Griflet",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5819": {
+        "option": "C",
+        "prediction": "Jeremiah",
+        "stepNum": 5
+    },
+    "single_trivia_dev_5827": {
+        "option": "B",
+        "prediction": "Foul",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5837": {
+        "option": "A",
+        "prediction": "Ishmael",
+        "stepNum": 0
+    },
+    "single_trivia_dev_5838": {
+        "option": "C",
+        "prediction": "Geraldine McQueen",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5840": {
+        "option": "B",
+        "prediction": "follicle",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5858": {
+        "option": "C",
+        "prediction": "honeysuckle",
+        "stepNum": 10
+    },
+    "single_trivia_dev_5933": {
+        "option": "B",
+        "prediction": "Wikipedia Title: Goal (sport)",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5935": {
+        "option": "C",
+        "prediction": "Lord Kitchener",
+        "stepNum": 7
+    },
+    "single_trivia_dev_5948": {
+        "option": "C",
+        "prediction": "Queens",
+        "stepNum": 10
+    },
+    "single_trivia_dev_596": {
+        "option": "B",
+        "prediction": "red",
+        "stepNum": 1
+    },
+    "single_trivia_dev_5999": {
+        "option": "B",
+        "prediction": "Slovakia",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6002": {
+        "option": "B",
+        "prediction": "Westminster Abbey",
+        "stepNum": 1
+    },
+    "single_trivia_dev_603": {
+        "option": "C",
+        "prediction": "Argentina",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6032": {
+        "option": "C",
+        "prediction": "Burton upon Trent",
+        "stepNum": 2
+    },
+    "single_trivia_dev_6044": {
+        "option": "B",
+        "prediction": "Dick Dastardly",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6050": {
+        "option": "B",
+        "prediction": "Bubba Watson",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6055": {
+        "option": "B",
+        "prediction": "1929",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6080": {
+        "option": "C",
+        "prediction": "son of York",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6090": {
+        "option": "B",
+        "prediction": "Stephanie Nakasian",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6102": {
+        "option": "C",
+        "prediction": "Yemen",
+        "stepNum": 5
+    },
+    "single_trivia_dev_6140": {
+        "option": "C",
+        "prediction": "Worcester",
+        "stepNum": 5
+    },
+    "single_trivia_dev_6143": {
+        "option": "C",
+        "prediction": "Wiltshire",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6148": {
+        "option": "C",
+        "prediction": "County Cricket Ground, Chelmsford",
+        "stepNum": 5
+    },
+    "single_trivia_dev_6155": {
+        "option": "C",
+        "prediction": "Pyrenees",
+        "stepNum": 6
+    },
+    "single_trivia_dev_6188": {
+        "option": "C",
+        "prediction": "Richard III",
+        "stepNum": 2
+    },
+    "single_trivia_dev_6189": {
+        "option": "A",
+        "prediction": "newspapers",
+        "stepNum": 0
+    },
+    "single_trivia_dev_6193": {
+        "option": "B",
+        "prediction": "June 4th revolution in Ghana",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6249": {
+        "option": "C",
+        "prediction": "the End of the Universe",
+        "stepNum": 2
+    },
+    "single_trivia_dev_6251": {
+        "option": "C",
+        "prediction": "Halifax",
+        "stepNum": 7
+    },
+    "single_trivia_dev_6268": {
+        "option": "B",
+        "prediction": "Pope Gregory IX",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6285": {
+        "option": "C",
+        "prediction": "Laboratory",
+        "stepNum": 4
+    },
+    "single_trivia_dev_629": {
+        "option": "C",
+        "prediction": "given birth",
+        "stepNum": 3
+    },
+    "single_trivia_dev_630": {
+        "option": "C",
+        "prediction": "Shehu Shagari",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6317": {
+        "option": "B",
+        "prediction": "The Listeners",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6323": {
+        "option": "C",
+        "prediction": "17th",
+        "stepNum": 5
+    },
+    "single_trivia_dev_6363": {
+        "option": "C",
+        "prediction": "Count Louis Zborowski",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6365": {
+        "option": "C",
+        "prediction": "Laurel and Hardy",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6383": {
+        "option": "C",
+        "prediction": "FC Bayern Munich",
+        "stepNum": 4
+    },
+    "single_trivia_dev_644": {
+        "option": "C",
+        "prediction": "Spain",
+        "stepNum": 6
+    },
+    "single_trivia_dev_6476": {
+        "option": "C",
+        "prediction": "point-to-point",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6478": {
+        "option": "B",
+        "prediction": "ten",
+        "stepNum": 1
+    },
+    "single_trivia_dev_648": {
+        "option": "C",
+        "prediction": "Iceland",
+        "stepNum": 2
+    },
+    "single_trivia_dev_6501": {
+        "option": "B",
+        "prediction": "smoking",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6518": {
+        "option": "C",
+        "prediction": "King Kong",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6546": {
+        "option": "C",
+        "prediction": "Scooby-Doo",
+        "stepNum": 4
+    },
+    "single_trivia_dev_655": {
+        "option": "C",
+        "prediction": "Louisiana",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6566": {
+        "option": "B",
+        "prediction": "Potala Palace",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6569": {
+        "option": "C",
+        "prediction": "L\u00fcbeck",
+        "stepNum": 5
+    },
+    "single_trivia_dev_658": {
+        "option": "C",
+        "prediction": "rabbits",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6580": {
+        "option": "C",
+        "prediction": "Guernica",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6597": {
+        "option": "C",
+        "prediction": "Time",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6598": {
+        "option": "C",
+        "prediction": "Six-Day War",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6603": {
+        "option": "C",
+        "prediction": "homosexuality",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6616": {
+        "option": "C",
+        "prediction": "J. R. R. Tolkien",
+        "stepNum": 10
+    },
+    "single_trivia_dev_663": {
+        "option": "C",
+        "prediction": "private investigator",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6637": {
+        "option": "C",
+        "prediction": "Irving Langmuir",
+        "stepNum": 7
+    },
+    "single_trivia_dev_6644": {
+        "option": "C",
+        "prediction": "the distance in which a celestial body, held together only by its own gravity, will disintegrate due to a second celestial body's tidal forces exceeding the first body's gravitational self-attraction",
+        "stepNum": 4
+    },
+    "single_trivia_dev_6645": {
+        "option": "C",
+        "prediction": "Digital image",
+        "stepNum": 2
+    },
+    "single_trivia_dev_6649": {
+        "option": "C",
+        "prediction": "Ibn Battuta",
+        "stepNum": 5
+    },
+    "single_trivia_dev_6669": {
+        "option": "C",
+        "prediction": "7",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6670": {
+        "option": "C",
+        "prediction": "Trinity College, Cambridge",
+        "stepNum": 4
+    },
+    "single_trivia_dev_67": {
+        "option": "B",
+        "prediction": "George S. Patton",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6703": {
+        "option": "C",
+        "prediction": "Dada",
+        "stepNum": 10
+    },
+    "single_trivia_dev_673": {
+        "option": "B",
+        "prediction": "John Steinbeck",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6757": {
+        "option": "B",
+        "prediction": "Victor",
+        "stepNum": 1
+    },
+    "single_trivia_dev_6762": {
+        "option": "C",
+        "prediction": "Ascot",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6766": {
+        "option": "A",
+        "prediction": "Toronto or Montreal",
+        "stepNum": 0
+    },
+    "single_trivia_dev_6804": {
+        "option": "C",
+        "prediction": "Ivory Coast",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6824": {
+        "option": "C",
+        "prediction": "Clumber Spaniel",
+        "stepNum": 6
+    },
+    "single_trivia_dev_6910": {
+        "option": "C",
+        "prediction": "Nepal",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6934": {
+        "option": "C",
+        "prediction": "Okinawa",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6937": {
+        "option": "C",
+        "prediction": "540\u00b0",
+        "stepNum": 2
+    },
+    "single_trivia_dev_6961": {
+        "option": "C",
+        "prediction": "Clint Eastwood",
+        "stepNum": 10
+    },
+    "single_trivia_dev_6971": {
+        "option": "C",
+        "prediction": "Long jump",
+        "stepNum": 3
+    },
+    "single_trivia_dev_6989": {
+        "option": "C",
+        "prediction": "John Wayne",
+        "stepNum": 4
+    },
+    "single_trivia_dev_699": {
+        "option": "C",
+        "prediction": "Mars",
+        "stepNum": 4
+    },
+    "single_trivia_dev_7002": {
+        "option": "C",
+        "prediction": "Repton",
+        "stepNum": 3
+    },
+    "single_trivia_dev_7023": {
+        "option": "C",
+        "prediction": "vanilla",
+        "stepNum": 10
+    },
+    "single_trivia_dev_7024": {
+        "option": "C",
+        "prediction": "Whipping knot",
+        "stepNum": 10
+    },
+    "single_trivia_dev_7027": {
+        "option": "B",
+        "prediction": "Pinguin",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7038": {
+        "option": "C",
+        "prediction": "green",
+        "stepNum": 3
+    },
+    "single_trivia_dev_704": {
+        "option": "C",
+        "prediction": "Peru",
+        "stepNum": 7
+    },
+    "single_trivia_dev_7053": {
+        "option": "C",
+        "prediction": "Show Boat",
+        "stepNum": 3
+    },
+    "single_trivia_dev_7054": {
+        "option": "C",
+        "prediction": "Macavity",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7069": {
+        "option": "C",
+        "prediction": "10 Rillington Place",
+        "stepNum": 6
+    },
+    "single_trivia_dev_7071": {
+        "option": "B",
+        "prediction": "Gerald Ford",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7105": {
+        "option": "C",
+        "prediction": "Golden Earring",
+        "stepNum": 5
+    },
+    "single_trivia_dev_7118": {
+        "option": "C",
+        "prediction": "entropy",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7145": {
+        "option": "C",
+        "prediction": "John Major",
+        "stepNum": 4
+    },
+    "single_trivia_dev_7179": {
+        "option": "C",
+        "prediction": "The Soldiers",
+        "stepNum": 10
+    },
+    "single_trivia_dev_7188": {
+        "option": "C",
+        "prediction": "South Africa",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7217": {
+        "option": "C",
+        "prediction": "Deep Purple",
+        "stepNum": 3
+    },
+    "single_trivia_dev_7223": {
+        "option": "C",
+        "prediction": "bisque",
+        "stepNum": 9
+    },
+    "single_trivia_dev_7250": {
+        "option": "C",
+        "prediction": "Betty Boop",
+        "stepNum": 4
+    },
+    "single_trivia_dev_7254": {
+        "option": "C",
+        "prediction": "Dimitar Berbatov",
+        "stepNum": 4
+    },
+    "single_trivia_dev_726": {
+        "option": "B",
+        "prediction": "Saudi Arabia",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7312": {
+        "option": "B",
+        "prediction": "Horst Kasner",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7327": {
+        "option": "B",
+        "prediction": "two",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7328": {
+        "option": "B",
+        "prediction": "Elicia MacKenzie",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7338": {
+        "option": "C",
+        "prediction": "1999",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7349": {
+        "option": "C",
+        "prediction": "Marshalsea Debtors' Prison",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7374": {
+        "option": "C",
+        "prediction": "particle",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7382": {
+        "option": "B",
+        "prediction": "Minnesota",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7404": {
+        "option": "C",
+        "prediction": "Lech Wasa",
+        "stepNum": 6
+    },
+    "single_trivia_dev_7415": {
+        "option": "C",
+        "prediction": "Kensington and Chelsea",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7419": {
+        "option": "C",
+        "prediction": "Futurism",
+        "stepNum": 10
+    },
+    "single_trivia_dev_7436": {
+        "option": "B",
+        "prediction": "African violet",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7450": {
+        "option": "C",
+        "prediction": "Coca-Cola",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7454": {
+        "option": "C",
+        "prediction": "Chichester",
+        "stepNum": 8
+    },
+    "single_trivia_dev_7469": {
+        "option": "C",
+        "prediction": "Birmingham",
+        "stepNum": 3
+    },
+    "single_trivia_dev_7486": {
+        "option": "B",
+        "prediction": "Dolmades",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7491": {
+        "option": "B",
+        "prediction": "Apple Blythe Alison Martin",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7531": {
+        "option": "C",
+        "prediction": "Australia",
+        "stepNum": 3
+    },
+    "single_trivia_dev_7538": {
+        "option": "C",
+        "prediction": "Jurassic Park",
+        "stepNum": 10
+    },
+    "single_trivia_dev_7552": {
+        "option": "B",
+        "prediction": "Demeter",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7582": {
+        "option": "C",
+        "prediction": "Brian Blessed",
+        "stepNum": 4
+    },
+    "single_trivia_dev_7583": {
+        "option": "C",
+        "prediction": "Bette Midler",
+        "stepNum": 5
+    },
+    "single_trivia_dev_7670": {
+        "option": "B",
+        "prediction": "George Stephens",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7690": {
+        "option": "C",
+        "prediction": "Vietnam",
+        "stepNum": 5
+    },
+    "single_trivia_dev_7726": {
+        "option": "C",
+        "prediction": "4 August",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7727": {
+        "option": "B",
+        "prediction": "500 euro note",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7739": {
+        "option": "B",
+        "prediction": "Terry Waite",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7765": {
+        "option": "C",
+        "prediction": "Gosford Park",
+        "stepNum": 4
+    },
+    "single_trivia_dev_7778": {
+        "option": "C",
+        "prediction": "rhombus",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7780": {
+        "option": "C",
+        "prediction": "In the Name of the Father",
+        "stepNum": 2
+    },
+    "single_trivia_dev_7805": {
+        "option": "C",
+        "prediction": "Oh Boy!",
+        "stepNum": 5
+    },
+    "single_trivia_dev_7820": {
+        "option": "B",
+        "prediction": "Ronnie Hazlehurst",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7838": {
+        "option": "B",
+        "prediction": "1 000",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7842": {
+        "option": "C",
+        "prediction": "Thomas Huntley-Wood",
+        "stepNum": 3
+    },
+    "single_trivia_dev_7847": {
+        "option": "C",
+        "prediction": "Caroline Quentin",
+        "stepNum": 4
+    },
+    "single_trivia_dev_7854": {
+        "option": "B",
+        "prediction": "Morecambe Bay",
+        "stepNum": 1
+    },
+    "single_trivia_dev_7864": {
+        "option": "C",
+        "prediction": "Ring Magazine",
+        "stepNum": 3
+    },
+    "single_trivia_dev_7903": {
+        "option": "B",
+        "prediction": "$10 bill",
+        "stepNum": 1
+    },
+    "single_trivia_dev_796": {
+        "option": "C",
+        "prediction": "Friday the 13th",
+        "stepNum": 10
+    },
+    "single_trivia_dev_7967": {
+        "option": "B",
+        "prediction": "drinking with the flies",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8027": {
+        "option": "B",
+        "prediction": "Paavo Nurmi",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8033": {
+        "option": "B",
+        "prediction": "Warlock of the Stonecrowns",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8034": {
+        "option": "C",
+        "prediction": "Paul McCartney",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8085": {
+        "option": "A",
+        "prediction": "dahlia",
+        "stepNum": 0
+    },
+    "single_trivia_dev_8099": {
+        "option": "B",
+        "prediction": "suicide",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8117": {
+        "option": "C",
+        "prediction": "Dudley Stuart John Moore",
+        "stepNum": 6
+    },
+    "single_trivia_dev_8124": {
+        "option": "C",
+        "prediction": "Prince Sizzo of Schwarzburg",
+        "stepNum": 5
+    },
+    "single_trivia_dev_8197": {
+        "option": "C",
+        "prediction": "Bayern Munich",
+        "stepNum": 10
+    },
+    "single_trivia_dev_8223": {
+        "option": "B",
+        "prediction": "1931",
+        "stepNum": 1
+    },
+    "single_trivia_dev_829": {
+        "option": "C",
+        "prediction": "Thaumatrope",
+        "stepNum": 5
+    },
+    "single_trivia_dev_8295": {
+        "option": "B",
+        "prediction": "darkness",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8310": {
+        "option": "B",
+        "prediction": "Croatia",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8323": {
+        "option": "C",
+        "prediction": "A Hard Day's Night",
+        "stepNum": 5
+    },
+    "single_trivia_dev_8334": {
+        "option": "C",
+        "prediction": "King James Version",
+        "stepNum": 4
+    },
+    "single_trivia_dev_8336": {
+        "option": "B",
+        "prediction": "Shem",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8358": {
+        "option": "B",
+        "prediction": "50th State of the United States of America",
+        "stepNum": 1
+    },
+    "single_trivia_dev_840": {
+        "option": "A",
+        "prediction": "ear",
+        "stepNum": 0
+    },
+    "single_trivia_dev_8405": {
+        "option": "B",
+        "prediction": "British Motor Corporation",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8423": {
+        "option": "B",
+        "prediction": "Father of Medicine",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8427": {
+        "option": "B",
+        "prediction": "vanilla",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8428": {
+        "option": "B",
+        "prediction": "Rolls-Royce",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8433": {
+        "option": "C",
+        "prediction": "Jiang Qing",
+        "stepNum": 10
+    },
+    "single_trivia_dev_8452": {
+        "option": "C",
+        "prediction": "a slut",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8472": {
+        "option": "C",
+        "prediction": "SpongeBob SquarePants",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8543": {
+        "option": "C",
+        "prediction": "Mickey Mouse",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8553": {
+        "option": "B",
+        "prediction": "Virginia",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8555": {
+        "option": "C",
+        "prediction": "Mayflower",
+        "stepNum": 10
+    },
+    "single_trivia_dev_8562": {
+        "option": "C",
+        "prediction": "Samuel F. B. Morse's electric telegraph",
+        "stepNum": 2
+    },
+    "single_trivia_dev_8563": {
+        "option": "C",
+        "prediction": "Andrew Johnson",
+        "stepNum": 10
+    },
+    "single_trivia_dev_8569": {
+        "option": "C",
+        "prediction": "AB+",
+        "stepNum": 4
+    },
+    "single_trivia_dev_8582": {
+        "option": "C",
+        "prediction": "molto",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8597": {
+        "option": "C",
+        "prediction": "Tony Awards",
+        "stepNum": 5
+    },
+    "single_trivia_dev_8605": {
+        "option": "C",
+        "prediction": "The Twilight Zone",
+        "stepNum": 2
+    },
+    "single_trivia_dev_863": {
+        "option": "B",
+        "prediction": "Julian Clary",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8632": {
+        "option": "C",
+        "prediction": "Franklin D. Roosevelt",
+        "stepNum": 5
+    },
+    "single_trivia_dev_8637": {
+        "option": "A",
+        "prediction": "5 wood",
+        "stepNum": 0
+    },
+    "single_trivia_dev_8670": {
+        "option": "C",
+        "prediction": "mountain",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8684": {
+        "option": "B",
+        "prediction": "False",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8699": {
+        "option": "A",
+        "prediction": "Chris Sarandon",
+        "stepNum": 0
+    },
+    "single_trivia_dev_8706": {
+        "option": "C",
+        "prediction": "Pinocchio",
+        "stepNum": 4
+    },
+    "single_trivia_dev_8708": {
+        "option": "C",
+        "prediction": "Terra incognita",
+        "stepNum": 2
+    },
+    "single_trivia_dev_8710": {
+        "option": "C",
+        "prediction": "Sapphire",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8728": {
+        "option": "C",
+        "prediction": "1949",
+        "stepNum": 4
+    },
+    "single_trivia_dev_8729": {
+        "option": "B",
+        "prediction": "Pizza Hut",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8757": {
+        "option": "A",
+        "prediction": "flea",
+        "stepNum": 0
+    },
+    "single_trivia_dev_8770": {
+        "option": "C",
+        "prediction": "face-off",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8774": {
+        "option": "B",
+        "prediction": "white",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8792": {
+        "option": "C",
+        "prediction": "Warner Bros.",
+        "stepNum": 10
+    },
+    "single_trivia_dev_8794": {
+        "option": "A",
+        "prediction": "bicycles",
+        "stepNum": 0
+    },
+    "single_trivia_dev_88": {
+        "option": "B",
+        "prediction": "Kevin Costner",
+        "stepNum": 1
+    },
+    "single_trivia_dev_8800": {
+        "option": "C",
+        "prediction": "Mars",
+        "stepNum": 4
+    },
+    "single_trivia_dev_8801": {
+        "option": "C",
+        "prediction": "Honda",
+        "stepNum": 10
+    },
+    "single_trivia_dev_8804": {
+        "option": "C",
+        "prediction": "Dallas",
+        "stepNum": 3
+    },
+    "single_trivia_dev_8811": {
+        "option": "C",
+        "prediction": "52",
+        "stepNum": 2
+    },
+    "single_trivia_dev_8817": {
+        "option": "B",
+        "prediction": "Titans",
+        "stepNum": 1
+    },
+    "single_trivia_dev_897": {
+        "option": "B",
+        "prediction": "King William IV",
+        "stepNum": 1
+    },
+    "single_trivia_dev_909": {
+        "option": "C",
+        "prediction": "Wendy's",
+        "stepNum": 5
+    },
+    "single_trivia_dev_955": {
+        "option": "C",
+        "prediction": "Atlantic Ocean",
+        "stepNum": 8
+    },
+    "single_trivia_dev_971": {
+        "option": "B",
+        "prediction": "1930",
+        "stepNum": 1
+    }
+}
